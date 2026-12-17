@@ -53,7 +53,7 @@ def flow() -> str:
     stepsB = ["Ölçekleme [lo, hi], 256×256 yamalar", "U-Net (16–256 filtre), BCE + Dice,\nST ile eğitim",
               "Sigmoid ≥ 0,50, yamaları birleştirme"]
     ys = [7.6, 6.5, 5.4]
-    box(0.5, 8.2, 4.2, 0.55, "A • vizedeki klasik yöntem (gerekçeli değişiklikle)", COL["A"])
+    box(0.5, 8.2, 4.2, 0.55, "A • vize yöntemi + gerekçeli değişiklik", COL["A"])
     box(5.3, 8.2, 4.2, 0.55, "B • sıfırdan eğitilen U-Net", COL["B"])
     for y, a, b in zip(ys, stepsA, stepsB):
         box(0.5, y - 0.45, 4.2, 0.8, a, "#e8eef6", "#15324f")
@@ -63,8 +63,8 @@ def flow() -> str:
         arrow(x, 7.15, x, 6.95)
         arrow(x, 6.05, x, 5.85)
         arrow(x, 4.95, x, 4.65)
-    box(0.5, 3.7, 9.0, 0.9, "Ortak son işlem (iki yönteme aynen): delik doldurma → alan ≥ 300 px → uzaklık dönüşümü + "
-        "h-maksimum watershed (σ=2, h=3) → kenara değen nesneleri çıkarma", "#f1f3f5", "#1b2733")
+    box(0.5, 3.7, 9.0, 0.9, "Ortak son işlem (iki yönteme aynen): delik doldurma → alan ≥ 300 px →\n"
+        "uzaklık dönüşümü + h-maksimum watershed (σ=2, h=3) → kenara değen nesneleri çıkarma", "#f1f3f5", "#1b2733")
     arrow(5, 3.7, 5, 3.4)
     box(0.5, 2.5, 9.0, 0.85, "Her çekirdekten 24 öznitelik (8 yoğunluk, 8 şekil, 8 GLCM doku; L=32, d=1) + "
         "D15 için çekirdek içi normalize doku", "#f1f3f5", "#1b2733")
@@ -106,8 +106,9 @@ def seg_examples(frames_: list[tuple[str, int]] | None = None, crop: int = 512) 
     pre = {m: S3.load_pre(m) for m in S3.METHODS}
     labs = {m: S3.load_labels(m) for m in S3.METHODS}
     from . import postprocess as PP
-    fig, axes = plt.subplots(len(frames_), 6, figsize=(15, 2.7 * len(frames_)))
-    for row, (s, t) in zip(axes, frames_):
+    fig, axes = plt.subplots(2 * len(frames_), 3, figsize=(9.6, 6.6 * len(frames_)))
+    for r0, (s, t) in enumerate(frames_):
+        row = list(axes[2 * r0]) + list(axes[2 * r0 + 1])
         k = S3._k(s, t)
         img = D.read_raw(s, t)
         st = D.read_st(s, t)
@@ -123,7 +124,8 @@ def seg_examples(frames_: list[tuple[str, int]] | None = None, crop: int = 512) 
                   ("B son işlem öncesi", PP.label8(pre["B"][k]), COL["02"]), ("B son işlem sonrası", labs["B"][k], "#7ee081")]
         for ax, (title, lab, color) in zip(row, panels):
             _overlay(ax, img[sl], None if lab is None else lab[sl], color, vmax)
-            ax.set_title(f"{s}/t{t:03d} • {title}", fontsize=8)
+            ax.set_title(f"{s}/t{t:03d} • {title}", fontsize=9)
+    fig.tight_layout(h_pad=0.6, w_pad=0.3)
     return str(_save(fig, "fig03_seg_examples.png", raw=True))
 
 
@@ -140,7 +142,7 @@ def counts(seg: pd.DataFrame) -> str:
             ax.axvspan(a - 0.5, b + 0.5, color="#000", alpha=0.04)
             ax.text((a + b) / 2, ax.get_ylim()[1], name, ha="center", va="top", fontsize=8, color="grey")
         ax.set_ylabel(f"Sekans {s}\nçekirdek sayısı")
-    axes[0].legend(frameon=False, ncol=3, loc="lower right")
+    axes[0].legend(frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, 1.22))
     axes[1].set_xlabel("Kare")
     return str(_save(fig, "fig04_counts.png"))
 
@@ -239,7 +241,7 @@ def rank_plot(seps: dict) -> str:
 
 
 def confusion(metrics: pd.DataFrame, exps=("D06", "D07", "D12", "D14", "D15", "D16")) -> str:
-    fig, axes = plt.subplots(2, len(exps), figsize=(2.4 * len(exps), 4.8))
+    fig, axes = plt.subplots(2, len(exps), figsize=(1.9 * len(exps), 4.4))
     for i, m in enumerate(S3.METHODS):
         for j, e in enumerate(exps):
             ax = axes[i, j]
@@ -336,29 +338,62 @@ def error_gallery(cat: pd.DataFrame, size: int = 160) -> str:
             if not len(c):
                 ax.set_title(f"{m} • {kind}\n(gözlenmedi)", fontsize=8)
                 continue
-            r = c.iloc[len(c) // 2]
-            s, t = r.sequence, int(r.frame)
+            s, t, (cy, cx), note = _pick_error(c, kind, labs[m])
             img = D.read_raw(s, t)
             lab = labs[m][S3._k(s, t)]
             tra = D.read_tra(s, t)
-            if kind == "kaçırılmış":
-                yy, xx = np.nonzero(tra == int(r.track_id))
-            elif kind == "parçalanmış":
-                st = D.read_st(s, t)
-                ids = [i for i in np.unique(st) if i > 0]
-                best = max(ids, key=lambda i: len(np.unique(lab[st == i])))
-                yy, xx = np.nonzero(st == best)
-            else:
-                yy, xx = np.nonzero(lab == int(r.obj_id))
-            cy, cx = int(yy.mean()), int(xx.mean())
             H, W = img.shape
             y0, x0 = np.clip(cy - size // 2, 0, H - size), np.clip(cx - size // 2, 0, W - size)
             sl = np.s_[y0:y0 + size, x0:x0 + size]
             _overlay(ax, img[sl], lab[sl], "#4fc3f7" if m == "A" else "#7ee081", np.percentile(img, 99.5))
-            ty, tx = np.nonzero(tra[sl] > 0)
-            ax.scatter(tx, ty, s=1, c="red", alpha=0.5)
-            ax.set_title(f"{m} • {kind}\n{s}/t{t:03d}", fontsize=8)
+            tc = tra[sl]
+            for tid in np.unique(tc[tc > 0]):
+                yy, xx = np.nonzero(tc == tid)
+                ax.plot(xx.mean(), yy.mean(), "+", color="red", ms=7, mew=1.5)
+            ax.set_title(f"{m} • {kind}\n{s}/t{t:03d} {note}", fontsize=8)
     return str(_save(fig, "fig14_error_gallery.png", raw=True))
+
+
+def _pick_error(c: pd.DataFrame, kind: str, labs) -> tuple:
+    """Hata türünü en açık gösteren örneği seçer; öncelik test, sonra doğrulama karelerindedir."""
+    c = c.assign(_o=c.split.map({"test": 0, "val": 1, "dev": 2})).sort_values(["_o", "sequence", "frame"])
+    best = None
+    for r in c.head(60).itertuples():
+        s, t = r.sequence, int(r.frame)
+        lab = labs[S3._k(s, t)]
+        tra = D.read_tra(s, t)
+        H, W = lab.shape
+        if kind == "kaçırılmış":
+            yy, xx = np.nonzero(tra == int(r.track_id))
+            edge = min(yy.min(), xx.min(), H - 1 - yy.max(), W - 1 - xx.max())
+            score, note = edge, "(kenardan uzak)" if edge > 40 else "(kenar kuralı)"
+        elif kind == "parçalanmış":
+            st = D.read_st(s, t)
+            for i in np.unique(st[st > 0]):
+                inside = lab[st == i]
+                parts = [p for p in np.unique(inside[inside > 0]) if (inside == p).sum() > 0.15 * inside.size]
+                if best is None or len(parts) > best[0]:
+                    yy, xx = np.nonzero(st == i)
+                    best = (len(parts), s, t, (int(yy.mean()), int(xx.mean())), f"({len(parts)} parça)")
+            continue
+        else:
+            yy, xx = np.nonzero(lab == int(r.obj_id))
+            if kind == "birleşmiş":
+                st = D.read_st(s, t)
+                obj = lab == int(r.obj_id)
+                ids, inside = np.unique(st[obj & (st > 0)], return_counts=True)
+                tot = dict(zip(*np.unique(st[np.isin(st, ids)], return_counts=True)))
+                score = int(sum(n >= 0.5 * tot[i] for i, n in zip(ids, inside)))
+                note = f"({score} ST çekirdeği)"
+            elif kind == "fazladan":
+                score, note = len(yy), f"({len(yy)} px)"
+            else:
+                score, note = 0, ""
+        if best is None or score > best[0]:
+            best = (score, s, t, (int(yy.mean()), int(xx.mean())), note)
+        if kind.startswith("yanlış"):
+            break
+    return best[1], best[2], best[3], best[4]
 
 
 def votes_example(preds: pd.DataFrame, method: str = "B") -> tuple[str, dict]:

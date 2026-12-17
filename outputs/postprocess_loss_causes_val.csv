@@ -1,0 +1,5 @@
+method,sequence,alan eşiği,kenar kuralı,korunur,maskede yok
+A,01,6,8,370,0
+A,02,21,0,365,15
+B,01,0,7,377,0
+B,02,4,0,372,25

@@ -75,19 +75,26 @@ def object_errors(lab: np.ndarray, tra: np.ndarray, st: np.ndarray) -> dict:
 
     - kaçırılan: hiçbir tahmin nesnesine düşmeyen TRA işareti
     - fazladan (YP): hiçbir TRA işareti içermeyen tahmin nesnesi
-    - birleşmiş: iki veya daha fazla TRA işareti içeren tahmin nesnesi
+    - birleşmiş: iki veya daha fazla TRA işaretinin her birinin alanının >= %50'sini
+      içeren tahmin nesnesi (işaretler disk biçimindedir; komşu işarete yalnızca
+      kenardan değmek birleşme sayılmaz)
     - parçalanmış: TRA işaretli bir ST çekirdeğinin, alanının >= %50'si içinde kalan
       iki veya daha fazla tahmin nesnesine bölünmesi
     """
     pids = [int(i) for i in np.unique(lab) if i > 0]
     tids = [int(i) for i in np.unique(tra) if i > 0]
-    pa, tb, _ = contingency(lab, tra)
+    pa, tb, tin = contingency(lab, tra)
+    area_t = np.bincount(tra.ravel())
     markers_in = {p: set() for p in pids}
-    for i, j in zip(pa, tb):
+    majority_in = {p: set() for p in pids}
+    for i, j, n in zip(pa, tb, tin):
         markers_in[int(i)].add(int(j))
+        if n >= 0.5 * area_t[j]:
+            majority_in[int(i)].add(int(j))
     covered = set(int(j) for j in tb)
     fp = [p for p in pids if len(markers_in[p]) == 0]
-    merged = [p for p in pids if len(markers_in[p]) >= 2]
+    merged = [p for p in pids if len(majority_in[p]) >= 2]
+    markers_in = majority_in
     missed = [t for t in tids if t not in covered]
     # parçalanma
     split = 0

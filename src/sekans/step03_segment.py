@@ -203,6 +203,21 @@ def segment_all() -> pd.DataFrame:
     return seg
 
 
+def refresh_object_errors() -> pd.DataFrame:
+    """Nesne hata sütunlarını kayıtlı etiketlerden yeniden hesaplar (maske, süre ve tahminler değişmez)."""
+    seg = pd.read_csv(C.OUT_DIR / "segmentation.csv", dtype={"sequence": str})
+    for m in METHODS:
+        labs = load_labels(m)
+        for i in seg.index[seg.method == m]:
+            s, t = seg.at[i, "sequence"], int(seg.at[i, "frame"])
+            oe = E.object_errors(labs[_k(s, t)], D.read_tra(s, t), D.read_st(s, t))
+            for k, v in oe.items():
+                if not k.endswith("_ids"):
+                    seg.at[i, k] = v
+    seg.to_csv(C.OUT_DIR / "segmentation.csv", index=False)
+    return seg
+
+
 def loss_causes(split: str = "dev") -> pd.DataFrame:
     """Gerçek çekirdek kaybı tanısı: her TRA işaretinin son işlemde neden düştüğü (yalnız dev)."""
     from scipy import ndimage as ndi

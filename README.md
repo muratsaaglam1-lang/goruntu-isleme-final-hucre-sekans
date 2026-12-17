@@ -1,7 +1,12 @@
 # Hücre Çekirdeklerinden Görüntü Sekansını Belirleme
 
 **Görüntü İşleme — Yüksek Lisans Final Projesi (2026–2027 Güz)**
-Öğrenci: **Murat Sağlam** (264327008) · Veri: Cell Tracking Challenge **Fluo-N2DH-GOWT1** (01 ve 02)
+
+| | |
+|---|---|
+| Öğrenci | **Murat Sağlam** |
+| Öğrenci no | **264327008** |
+| Veri | Cell Tracking Challenge **Fluo-N2DH-GOWT1**, sekans 01 (sınıf 0) ve 02 (sınıf 1) |
 
 Bir floresan mikroskopi karesinin 01 mi 02 mi sekansından geldiği, tek tek çekirdeklerden ve karedeki
 bütün çekirdeklerden çıkarılan özniteliklerle tahmin edilir. İki segmentasyon yöntemi paralel çalıştırılır:
@@ -53,14 +58,44 @@ pip install -r requirements.txt
 
 Komut satırı alternatifi: `python run_all.py --stage predictions` ve `python run_all.py --stage evaluate`.
 
-## Test güvenliği
+Rapor, `outputs/` altındaki CSV dosyalarından üretilir (`src/sekans/report.py`). Böylece rapordaki
+sayılar CSV dosyalarıyla birebir aynıdır. PDF, Chrome veya Edge'in başsız yazdırma özelliğiyle oluşturulur
+ve `teslim/Rapor.pdf` dosyasına yazılır:
+
+```bash
+python -c "import sys; sys.path.insert(0, 'src'); from sekans import report; report.main(github='<depo bağlantısı>', commit1='<id>', commit2='<id>')"
+```
+
+PDF örnek ham görüntüler içerdiği için depoya yüklenmez; özel teslimde paylaşılır.
+
+## Temel sonuçlar (test, 34 kare)
+
+| Ölçüt | A (klasik) | B (U-Net) |
+|---|---|---|
+| ST'ye göre piksel Dice (164 kare) | 0,936 | 0,969 |
+| Maskeli GT'ye göre Dice (42 kare) | 0,800 | 0,948 |
+| Sayım MAE (test) | 1,32 | 0,32 |
+| **D15** çekirdek düzeyi dengeli doğruluk (birincil sonuç) | **0,554** | **0,589** |
+| D07 çekirdek düzeyi, 24 öznitelik | 0,630 | 0,608 |
+| D12 kare düzeyi, çoğunluk oyu | 1,000 | 1,000 |
+| D16 kare düzeyi, normalize çekirdek oyu | 0,676 | 0,912 |
+
+Çekirdek düzeyinde ayrım zayıftır. Kare düzeyindeki yüksek başarı büyük ölçüde iki kayıt arasındaki
+mutlak parlaklık farkından gelir; bu sonuç yeni sekanslara genellenemez. Ayrıntılar ve tartışma raporda
+(özel teslim), bütün sayılar `outputs/` altındaki CSV dosyalarındadır.
+
+## Test güvenliği ve commit düzeni
 
 1. Bütün ayarlar (A yönteminin k değeri, son işlem, öznitelik seçimleri, D12 kuralı) yalnızca
    geliştirme ve doğrulama verisiyle belirlenir.
 2. `pipeline.lock()` test tahminlerinin ve `config.json` dosyasının SHA-256 özetlerini
    `outputs/test_lock_manifest.json` dosyasına yazar. `pipeline.evaluate()` kilidi doğrulamadan ve
    tahminleri yeniden üretip kilitli dosyayla karşılaştırmadan test metriklerini hesaplamaz.
-3. Kilit ve test metrikleri iki ayrı commit ile yüklenir.
+3. Kilit ve test metrikleri iki ayrı commit ile yüklenir:
+   * **Commit 1** (`5375cee`): ayarlar, `config.json`, `split.csv`, D01–D16 test tahminleri ve kilit.
+   * **Commit 2**: test metrikleri, kontroller, bonus deneyler, şekiller ve rapor üreticisi.
+4. Test sonrasında yalnızca hata kataloğundaki "birleşmiş çekirdek" tanımı raporlama amacıyla
+   düzeltildi; tahminler ve metrikler bu düzeltmeden etkilenmez.
 
 ## Dosyalar
 
@@ -68,13 +103,17 @@ Komut satırı alternatifi: `python run_all.py --stage predictions` ve `python r
 |---|---|
 | `main.ipynb` | Klasik yöntem, analizler ve otomatik deney döngüsü (çıktıları temizlenmiş) |
 | `UNet_Starter.ipynb` | Öğretim elemanının başlangıç defteri; yalnızca seed, veri yolu ve çıktı klasörü uyarlandı |
-| `src/sekans/` | Modüller: `data`, `method_a`, `postprocess`, `segeval`, `features`, `analysis`, `classify`, `step01…06`, `figures`, `pipeline` |
+| `src/sekans/` | Modüller: `data`, `method_a`, `postprocess`, `segeval`, `features`, `analysis`, `classify`, `step01…06`, `figures`, `pipeline`, `report` |
 | `config.json` | Fiilen kullanılan bütün parametreler, seçimler ve yazılım sürümleri |
 | `outputs/split.csv` | Sekans, kare, veri grubu, tampon, GT/ST/TRA ve anotasyon kapsamı, vize rolü |
 | `outputs/training.csv` | U-Net epoch kaydı |
 | `outputs/segmentation.csv` | Kare bazlı segmentasyon (ST, GT), sayım, nesne hataları ve süre |
 | `outputs/cells.csv`, `frames.csv`, `selection.csv` | Çekirdek öznitelikleri, kare özetleri (72), istatistikler ve seçimler |
 | `outputs/predictions.csv`, `metrics.csv` | Deney tahminleri ve toplu metrikler |
+| `outputs/test_lock_manifest.json` | Kilitli dosyaların SHA-256 özetleri |
+| `outputs/visual_guess.csv`, `control_*.csv` | Kontrol 1–3: görsel tahmin, ön işleme, sınır hatası |
+| `outputs/error_catalog.csv`, `gt_matches.csv` | Hata galerisi kataloğu ve GT eşleşmeleri |
+| `outputs/bonus_*.csv` | İsteğe bağlı deneyler B1–B4 (ana puandan ayrı) |
 | `figures/` | Ham görüntü içermeyen grafikler |
 
 `best_model.pth` dosyası ve ham görüntü içeren şekiller (`report_figures/`) yalnızca özel teslimde paylaşılır.

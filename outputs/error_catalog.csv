@@ -1,0 +1,2155 @@
+method,sequence,frame,split,kind,obj_id,count,track_id
+A,01,1,test,fazladan,7.0,,
+A,01,1,test,parçalanmış,,1.0,
+A,01,2,test,fazladan,7.0,,
+A,01,2,test,parçalanmış,,1.0,
+A,01,3,test,fazladan,3.0,,
+A,01,3,test,fazladan,8.0,,
+A,01,3,test,parçalanmış,,1.0,
+A,01,5,test,parçalanmış,,1.0,
+A,01,6,test,parçalanmış,,2.0,
+A,01,7,test,fazladan,3.0,,
+A,01,7,test,fazladan,8.0,,
+A,01,8,test,fazladan,7.0,,
+A,01,8,test,parçalanmış,,1.0,
+A,01,9,test,fazladan,7.0,,
+A,01,9,test,parçalanmış,,1.0,
+A,01,10,test,parçalanmış,,1.0,
+A,01,12,test,parçalanmış,,1.0,
+A,01,13,test,parçalanmış,,2.0,
+A,01,14,test,parçalanmış,,1.0,
+A,01,16,test,parçalanmış,,1.0,
+A,01,22,val,kaçırılmış,,,10.0
+A,01,22,val,parçalanmış,,2.0,
+A,01,23,val,parçalanmış,,1.0,
+A,01,24,val,fazladan,7.0,,
+A,01,24,val,kaçırılmış,,,10.0
+A,01,25,val,fazladan,7.0,,
+A,01,26,val,parçalanmış,,1.0,
+A,01,27,val,kaçırılmış,,,10.0
+A,01,28,val,kaçırılmış,,,10.0
+A,01,28,val,parçalanmış,,1.0,
+A,01,29,val,kaçırılmış,,,10.0
+A,01,29,val,parçalanmış,,1.0,
+A,01,30,val,kaçırılmış,,,3.0
+A,01,31,val,kaçırılmış,,,3.0
+A,01,32,val,fazladan,6.0,,
+A,01,32,val,kaçırılmış,,,3.0
+A,01,32,val,parçalanmış,,1.0,
+A,01,33,val,fazladan,2.0,,
+A,01,33,val,kaçırılmış,,,3.0
+A,01,34,val,kaçırılmış,,,3.0
+A,01,34,val,parçalanmış,,1.0,
+A,01,35,val,kaçırılmış,,,3.0
+A,01,35,val,kaçırılmış,,,10.0
+A,01,35,val,parçalanmış,,1.0,
+A,01,36,val,kaçırılmış,,,3.0
+A,01,37,val,fazladan,6.0,,
+A,01,37,val,kaçırılmış,,,3.0
+A,01,43,dev,kaçırılmış,,,3.0
+A,01,43,dev,kaçırılmış,,,10.0
+A,01,43,dev,parçalanmış,,1.0,
+A,01,44,dev,fazladan,2.0,,
+A,01,44,dev,kaçırılmış,,,3.0
+A,01,44,dev,kaçırılmış,,,10.0
+A,01,45,dev,kaçırılmış,,,3.0
+A,01,45,dev,kaçırılmış,,,10.0
+A,01,45,dev,parçalanmış,,2.0,
+A,01,46,dev,kaçırılmış,,,3.0
+A,01,46,dev,kaçırılmış,,,10.0
+A,01,46,dev,parçalanmış,,2.0,
+A,01,47,dev,fazladan,6.0,,
+A,01,47,dev,kaçırılmış,,,3.0
+A,01,47,dev,kaçırılmış,,,12.0
+A,01,48,dev,kaçırılmış,,,3.0
+A,01,49,dev,kaçırılmış,,,3.0
+A,01,49,dev,kaçırılmış,,,14.0
+A,01,50,dev,kaçırılmış,,,3.0
+A,01,50,dev,kaçırılmış,,,9.0
+A,01,51,dev,kaçırılmış,,,3.0
+A,01,51,dev,kaçırılmış,,,9.0
+A,01,52,dev,fazladan,5.0,,
+A,01,52,dev,kaçırılmış,,,3.0
+A,01,53,dev,kaçırılmış,,,3.0
+A,01,54,dev,kaçırılmış,,,3.0
+A,01,55,dev,kaçırılmış,,,3.0
+A,01,56,dev,kaçırılmış,,,3.0
+A,01,57,dev,kaçırılmış,,,3.0
+A,01,58,dev,kaçırılmış,,,3.0
+A,01,59,dev,fazladan,5.0,,
+A,01,59,dev,fazladan,8.0,,
+A,01,59,dev,kaçırılmış,,,3.0
+A,01,60,dev,fazladan,2.0,,
+A,01,60,dev,fazladan,6.0,,
+A,01,60,dev,fazladan,22.0,,
+A,01,60,dev,kaçırılmış,,,3.0
+A,01,61,dev,kaçırılmış,,,3.0
+A,01,62,dev,kaçırılmış,,,3.0
+A,01,63,dev,fazladan,5.0,,
+A,01,63,dev,kaçırılmış,,,3.0
+A,01,64,dev,kaçırılmış,,,3.0
+A,01,65,dev,fazladan,5.0,,
+A,01,65,dev,kaçırılmış,,,3.0
+A,01,66,dev,kaçırılmış,,,3.0
+A,01,67,dev,kaçırılmış,,,3.0
+A,01,68,dev,fazladan,5.0,,
+A,01,68,dev,kaçırılmış,,,3.0
+A,01,69,dev,kaçırılmış,,,3.0
+A,01,70,dev,fazladan,2.0,,
+A,01,70,dev,fazladan,3.0,,
+A,01,70,dev,fazladan,22.0,,
+A,01,70,dev,fazladan,23.0,,
+A,01,70,dev,fazladan,24.0,,
+A,01,70,dev,kaçırılmış,,,3.0
+A,01,71,dev,fazladan,2.0,,
+A,01,71,dev,fazladan,22.0,,
+A,01,71,dev,kaçırılmış,,,3.0
+A,01,72,dev,fazladan,20.0,,
+A,01,72,dev,kaçırılmış,,,3.0
+A,01,73,dev,kaçırılmış,,,3.0
+A,01,74,dev,kaçırılmış,,,3.0
+A,01,75,dev,fazladan,2.0,,
+A,01,75,dev,fazladan,6.0,,
+A,01,75,dev,fazladan,23.0,,
+A,01,75,dev,kaçırılmış,,,3.0
+A,01,76,dev,fazladan,1.0,,
+A,01,76,dev,fazladan,6.0,,
+A,01,76,dev,fazladan,22.0,,
+A,01,76,dev,fazladan,24.0,,
+A,01,76,dev,kaçırılmış,,,3.0
+A,01,77,dev,kaçırılmış,,,3.0
+A,01,78,dev,fazladan,7.0,,
+A,01,78,dev,kaçırılmış,,,3.0
+A,01,79,dev,fazladan,5.0,,
+A,01,79,dev,fazladan,8.0,,
+A,01,79,dev,kaçırılmış,,,3.0
+A,01,80,dev,fazladan,5.0,,
+A,01,80,dev,fazladan,8.0,,
+A,01,80,dev,kaçırılmış,,,3.0
+A,01,81,dev,fazladan,5.0,,
+A,01,81,dev,fazladan,8.0,,
+A,01,81,dev,fazladan,21.0,,
+A,01,81,dev,kaçırılmış,,,3.0
+A,01,82,dev,fazladan,7.0,,
+A,01,82,dev,fazladan,20.0,,
+A,01,82,dev,kaçırılmış,,,3.0
+A,01,83,dev,fazladan,7.0,,
+A,01,83,dev,kaçırılmış,,,3.0
+A,01,84,dev,fazladan,7.0,,
+A,01,84,dev,kaçırılmış,,,3.0
+A,01,85,dev,kaçırılmış,,,3.0
+A,01,86,dev,fazladan,22.0,,
+A,01,86,dev,kaçırılmış,,,3.0
+A,01,86,dev,parçalanmış,,1.0,
+A,01,87,dev,fazladan,2.0,,
+A,01,87,dev,fazladan,6.0,,
+A,01,87,dev,fazladan,23.0,,
+A,01,87,dev,fazladan,24.0,,
+A,01,87,dev,kaçırılmış,,,3.0
+A,01,88,dev,fazladan,19.0,,
+A,01,88,dev,kaçırılmış,,,2.0
+A,01,88,dev,kaçırılmış,,,3.0
+A,01,89,dev,kaçırılmış,,,2.0
+A,01,89,dev,kaçırılmış,,,3.0
+A,01,90,dev,fazladan,4.0,,
+A,01,90,dev,kaçırılmış,,,2.0
+A,01,90,dev,kaçırılmış,,,3.0
+A,01,91,dev,fazladan,4.0,,
+A,01,91,dev,fazladan,5.0,,
+A,01,91,dev,fazladan,7.0,,
+A,01,91,dev,kaçırılmış,,,2.0
+A,01,91,dev,kaçırılmış,,,3.0
+A,02,0,test,kaçırılmış,,,40.0
+A,02,0,test,kaçırılmış,,,55.0
+A,02,0,test,kaçırılmış,,,58.0
+A,02,1,test,fazladan,1.0,,
+A,02,1,test,fazladan,6.0,,
+A,02,1,test,kaçırılmış,,,40.0
+A,02,1,test,kaçırılmış,,,55.0
+A,02,2,test,fazladan,1.0,,
+A,02,2,test,kaçırılmış,,,39.0
+A,02,2,test,kaçırılmış,,,55.0
+A,02,3,test,fazladan,1.0,,
+A,02,3,test,fazladan,2.0,,
+A,02,3,test,kaçırılmış,,,39.0
+A,02,3,test,kaçırılmış,,,55.0
+A,02,4,test,fazladan,1.0,,
+A,02,4,test,fazladan,2.0,,
+A,02,4,test,fazladan,3.0,,
+A,02,4,test,kaçırılmış,,,55.0
+A,02,5,test,fazladan,1.0,,
+A,02,5,test,fazladan,2.0,,
+A,02,5,test,fazladan,5.0,,
+A,02,5,test,fazladan,19.0,,
+A,02,5,test,kaçırılmış,,,55.0
+A,02,5,test,kaçırılmış,,,58.0
+A,02,6,test,fazladan,1.0,,
+A,02,6,test,fazladan,2.0,,
+A,02,6,test,fazladan,19.0,,
+A,02,6,test,kaçırılmış,,,55.0
+A,02,6,test,kaçırılmış,,,58.0
+A,02,7,test,fazladan,1.0,,
+A,02,7,test,kaçırılmış,,,55.0
+A,02,7,test,kaçırılmış,,,58.0
+A,02,7,test,parçalanmış,,1.0,
+A,02,8,test,fazladan,1.0,,
+A,02,8,test,kaçırılmış,,,55.0
+A,02,8,test,kaçırılmış,,,58.0
+A,02,9,test,fazladan,1.0,,
+A,02,9,test,kaçırılmış,,,55.0
+A,02,10,test,fazladan,1.0,,
+A,02,10,test,fazladan,2.0,,
+A,02,10,test,kaçırılmış,,,30.0
+A,02,10,test,kaçırılmış,,,55.0
+A,02,10,test,kaçırılmış,,,58.0
+A,02,11,test,fazladan,1.0,,
+A,02,11,test,fazladan,2.0,,
+A,02,11,test,fazladan,3.0,,
+A,02,11,test,fazladan,5.0,,
+A,02,11,test,kaçırılmış,,,30.0
+A,02,11,test,kaçırılmış,,,55.0
+A,02,11,test,kaçırılmış,,,58.0
+A,02,12,test,fazladan,1.0,,
+A,02,12,test,fazladan,2.0,,
+A,02,12,test,fazladan,3.0,,
+A,02,12,test,fazladan,4.0,,
+A,02,12,test,fazladan,9.0,,
+A,02,12,test,kaçırılmış,,,30.0
+A,02,12,test,kaçırılmış,,,55.0
+A,02,13,test,fazladan,1.0,,
+A,02,13,test,fazladan,3.0,,
+A,02,13,test,fazladan,5.0,,
+A,02,13,test,kaçırılmış,,,55.0
+A,02,13,test,kaçırılmış,,,58.0
+A,02,14,test,fazladan,1.0,,
+A,02,14,test,fazladan,2.0,,
+A,02,14,test,fazladan,6.0,,
+A,02,14,test,kaçırılmış,,,55.0
+A,02,14,test,kaçırılmış,,,58.0
+A,02,15,test,fazladan,1.0,,
+A,02,15,test,fazladan,2.0,,
+A,02,15,test,fazladan,4.0,,
+A,02,15,test,fazladan,17.0,,
+A,02,15,test,kaçırılmış,,,55.0
+A,02,15,test,kaçırılmış,,,58.0
+A,02,16,test,fazladan,1.0,,
+A,02,16,test,fazladan,2.0,,
+A,02,16,test,fazladan,3.0,,
+A,02,16,test,fazladan,4.0,,
+A,02,16,test,fazladan,26.0,,
+A,02,16,test,kaçırılmış,,,55.0
+A,02,22,val,fazladan,1.0,,
+A,02,22,val,fazladan,2.0,,
+A,02,22,val,fazladan,3.0,,
+A,02,22,val,fazladan,9.0,,
+A,02,22,val,fazladan,28.0,,
+A,02,22,val,fazladan,29.0,,
+A,02,22,val,fazladan,30.0,,
+A,02,22,val,kaçırılmış,,,55.0
+A,02,23,val,fazladan,1.0,,
+A,02,23,val,fazladan,2.0,,
+A,02,23,val,kaçırılmış,,,55.0
+A,02,24,val,fazladan,1.0,,
+A,02,24,val,fazladan,2.0,,
+A,02,24,val,fazladan,4.0,,
+A,02,24,val,kaçırılmış,,,55.0
+A,02,25,val,fazladan,1.0,,
+A,02,25,val,fazladan,2.0,,
+A,02,25,val,fazladan,5.0,,
+A,02,25,val,fazladan,26.0,,
+A,02,25,val,kaçırılmış,,,55.0
+A,02,25,val,kaçırılmış,,,61.0
+A,02,25,val,kaçırılmış,,,62.0
+A,02,26,val,fazladan,1.0,,
+A,02,26,val,fazladan,2.0,,
+A,02,26,val,fazladan,3.0,,
+A,02,26,val,fazladan,7.0,,
+A,02,26,val,kaçırılmış,,,55.0
+A,02,26,val,kaçırılmış,,,62.0
+A,02,27,val,fazladan,1.0,,
+A,02,27,val,fazladan,2.0,,
+A,02,27,val,fazladan,3.0,,
+A,02,27,val,kaçırılmış,,,55.0
+A,02,27,val,kaçırılmış,,,61.0
+A,02,27,val,kaçırılmış,,,62.0
+A,02,28,val,fazladan,1.0,,
+A,02,28,val,fazladan,2.0,,
+A,02,28,val,fazladan,4.0,,
+A,02,28,val,fazladan,28.0,,
+A,02,28,val,kaçırılmış,,,55.0
+A,02,28,val,kaçırılmış,,,61.0
+A,02,28,val,kaçırılmış,,,62.0
+A,02,28,val,parçalanmış,,1.0,
+A,02,29,val,fazladan,1.0,,
+A,02,29,val,fazladan,2.0,,
+A,02,29,val,fazladan,3.0,,
+A,02,29,val,kaçırılmış,,,55.0
+A,02,29,val,kaçırılmış,,,61.0
+A,02,29,val,kaçırılmış,,,62.0
+A,02,29,val,parçalanmış,,1.0,
+A,02,30,val,fazladan,1.0,,
+A,02,30,val,fazladan,2.0,,
+A,02,30,val,kaçırılmış,,,55.0
+A,02,30,val,kaçırılmış,,,61.0
+A,02,30,val,kaçırılmış,,,62.0
+A,02,30,val,parçalanmış,,1.0,
+A,02,31,val,fazladan,1.0,,
+A,02,31,val,kaçırılmış,,,55.0
+A,02,31,val,kaçırılmış,,,62.0
+A,02,32,val,fazladan,1.0,,
+A,02,32,val,fazladan,2.0,,
+A,02,32,val,fazladan,5.0,,
+A,02,32,val,fazladan,27.0,,
+A,02,32,val,kaçırılmış,,,55.0
+A,02,32,val,kaçırılmış,,,62.0
+A,02,33,val,fazladan,1.0,,
+A,02,33,val,fazladan,2.0,,
+A,02,33,val,fazladan,26.0,,
+A,02,33,val,fazladan,27.0,,
+A,02,33,val,kaçırılmış,,,55.0
+A,02,33,val,kaçırılmış,,,62.0
+A,02,34,val,kaçırılmış,,,55.0
+A,02,34,val,kaçırılmış,,,61.0
+A,02,34,val,kaçırılmış,,,62.0
+A,02,35,val,fazladan,1.0,,
+A,02,35,val,fazladan,2.0,,
+A,02,35,val,fazladan,3.0,,
+A,02,35,val,fazladan,6.0,,
+A,02,35,val,kaçırılmış,,,55.0
+A,02,35,val,kaçırılmış,,,62.0
+A,02,36,val,fazladan,1.0,,
+A,02,36,val,fazladan,2.0,,
+A,02,36,val,fazladan,4.0,,
+A,02,36,val,kaçırılmış,,,55.0
+A,02,36,val,kaçırılmış,,,62.0
+A,02,36,val,kaçırılmış,,,63.0
+A,02,37,val,fazladan,1.0,,
+A,02,37,val,fazladan,4.0,,
+A,02,37,val,fazladan,10.0,,
+A,02,37,val,kaçırılmış,,,55.0
+A,02,37,val,kaçırılmış,,,62.0
+A,02,43,dev,fazladan,1.0,,
+A,02,43,dev,fazladan,3.0,,
+A,02,43,dev,fazladan,6.0,,
+A,02,43,dev,kaçırılmış,,,55.0
+A,02,43,dev,kaçırılmış,,,61.0
+A,02,43,dev,kaçırılmış,,,62.0
+A,02,44,dev,fazladan,1.0,,
+A,02,44,dev,fazladan,2.0,,
+A,02,44,dev,fazladan,4.0,,
+A,02,44,dev,fazladan,7.0,,
+A,02,44,dev,fazladan,29.0,,
+A,02,44,dev,fazladan,30.0,,
+A,02,44,dev,fazladan,31.0,,
+A,02,44,dev,kaçırılmış,,,55.0
+A,02,44,dev,kaçırılmış,,,62.0
+A,02,45,dev,fazladan,1.0,,
+A,02,45,dev,fazladan,3.0,,
+A,02,45,dev,kaçırılmış,,,55.0
+A,02,45,dev,kaçırılmış,,,62.0
+A,02,46,dev,fazladan,1.0,,
+A,02,46,dev,fazladan,4.0,,
+A,02,46,dev,fazladan,5.0,,
+A,02,46,dev,kaçırılmış,,,55.0
+A,02,46,dev,kaçırılmış,,,62.0
+A,02,46,dev,kaçırılmış,,,64.0
+A,02,47,dev,kaçırılmış,,,55.0
+A,02,47,dev,kaçırılmış,,,61.0
+A,02,47,dev,kaçırılmış,,,62.0
+A,02,48,dev,fazladan,3.0,,
+A,02,48,dev,fazladan,7.0,,
+A,02,48,dev,fazladan,30.0,,
+A,02,48,dev,kaçırılmış,,,55.0
+A,02,48,dev,kaçırılmış,,,62.0
+A,02,48,dev,kaçırılmış,,,67.0
+A,02,49,dev,fazladan,1.0,,
+A,02,49,dev,fazladan,4.0,,
+A,02,49,dev,fazladan,28.0,,
+A,02,49,dev,kaçırılmış,,,55.0
+A,02,49,dev,kaçırılmış,,,62.0
+A,02,49,dev,kaçırılmış,,,67.0
+A,02,50,dev,fazladan,1.0,,
+A,02,50,dev,fazladan,4.0,,
+A,02,50,dev,fazladan,29.0,,
+A,02,50,dev,kaçırılmış,,,55.0
+A,02,50,dev,kaçırılmış,,,62.0
+A,02,51,dev,fazladan,1.0,,
+A,02,51,dev,fazladan,4.0,,
+A,02,51,dev,kaçırılmış,,,55.0
+A,02,51,dev,kaçırılmış,,,62.0
+A,02,52,dev,fazladan,1.0,,
+A,02,52,dev,fazladan,4.0,,
+A,02,52,dev,kaçırılmış,,,55.0
+A,02,52,dev,kaçırılmış,,,62.0
+A,02,53,dev,fazladan,3.0,,
+A,02,53,dev,kaçırılmış,,,55.0
+A,02,53,dev,kaçırılmış,,,62.0
+A,02,53,dev,parçalanmış,,1.0,
+A,02,54,dev,fazladan,1.0,,
+A,02,54,dev,fazladan,2.0,,
+A,02,54,dev,fazladan,5.0,,
+A,02,54,dev,fazladan,32.0,,
+A,02,54,dev,kaçırılmış,,,55.0
+A,02,54,dev,kaçırılmış,,,59.0
+A,02,54,dev,kaçırılmış,,,62.0
+A,02,55,dev,fazladan,3.0,,
+A,02,55,dev,fazladan,10.0,,
+A,02,55,dev,fazladan,31.0,,
+A,02,55,dev,kaçırılmış,,,55.0
+A,02,55,dev,kaçırılmış,,,59.0
+A,02,55,dev,kaçırılmış,,,62.0
+A,02,56,dev,fazladan,2.0,,
+A,02,56,dev,fazladan,30.0,,
+A,02,56,dev,fazladan,31.0,,
+A,02,56,dev,kaçırılmış,,,55.0
+A,02,56,dev,kaçırılmış,,,59.0
+A,02,56,dev,kaçırılmış,,,62.0
+A,02,57,dev,fazladan,3.0,,
+A,02,57,dev,kaçırılmış,,,55.0
+A,02,57,dev,kaçırılmış,,,59.0
+A,02,57,dev,kaçırılmış,,,62.0
+A,02,58,dev,fazladan,3.0,,
+A,02,58,dev,kaçırılmış,,,55.0
+A,02,58,dev,kaçırılmış,,,59.0
+A,02,58,dev,kaçırılmış,,,62.0
+A,02,59,dev,fazladan,1.0,,
+A,02,59,dev,fazladan,4.0,,
+A,02,59,dev,kaçırılmış,,,55.0
+A,02,59,dev,kaçırılmış,,,59.0
+A,02,59,dev,kaçırılmış,,,62.0
+A,02,60,dev,fazladan,2.0,,
+A,02,60,dev,fazladan,3.0,,
+A,02,60,dev,fazladan,4.0,,
+A,02,60,dev,fazladan,31.0,,
+A,02,60,dev,fazladan,32.0,,
+A,02,60,dev,kaçırılmış,,,55.0
+A,02,60,dev,kaçırılmış,,,59.0
+A,02,60,dev,kaçırılmış,,,61.0
+A,02,60,dev,kaçırılmış,,,62.0
+A,02,61,dev,kaçırılmış,,,55.0
+A,02,61,dev,kaçırılmış,,,59.0
+A,02,61,dev,kaçırılmış,,,62.0
+A,02,62,dev,fazladan,1.0,,
+A,02,62,dev,kaçırılmış,,,59.0
+A,02,62,dev,kaçırılmış,,,62.0
+A,02,63,dev,kaçırılmış,,,55.0
+A,02,63,dev,kaçırılmış,,,62.0
+A,02,64,dev,fazladan,1.0,,
+A,02,64,dev,kaçırılmış,,,55.0
+A,02,64,dev,kaçırılmış,,,59.0
+A,02,64,dev,kaçırılmış,,,62.0
+A,02,65,dev,kaçırılmış,,,55.0
+A,02,65,dev,kaçırılmış,,,59.0
+A,02,65,dev,kaçırılmış,,,62.0
+A,02,66,dev,kaçırılmış,,,55.0
+A,02,66,dev,kaçırılmış,,,59.0
+A,02,66,dev,kaçırılmış,,,61.0
+A,02,66,dev,kaçırılmış,,,62.0
+A,02,67,dev,fazladan,2.0,,
+A,02,67,dev,kaçırılmış,,,55.0
+A,02,67,dev,kaçırılmış,,,59.0
+A,02,67,dev,kaçırılmış,,,61.0
+A,02,67,dev,kaçırılmış,,,62.0
+A,02,68,dev,fazladan,4.0,,
+A,02,68,dev,kaçırılmış,,,55.0
+A,02,68,dev,kaçırılmış,,,59.0
+A,02,68,dev,kaçırılmış,,,62.0
+A,02,68,dev,parçalanmış,,1.0,
+A,02,69,dev,fazladan,3.0,,
+A,02,69,dev,kaçırılmış,,,55.0
+A,02,69,dev,kaçırılmış,,,59.0
+A,02,69,dev,kaçırılmış,,,62.0
+A,02,70,dev,fazladan,3.0,,
+A,02,70,dev,kaçırılmış,,,55.0
+A,02,70,dev,kaçırılmış,,,59.0
+A,02,70,dev,kaçırılmış,,,62.0
+A,02,71,dev,fazladan,2.0,,
+A,02,71,dev,kaçırılmış,,,55.0
+A,02,71,dev,kaçırılmış,,,59.0
+A,02,71,dev,kaçırılmış,,,61.0
+A,02,71,dev,kaçırılmış,,,62.0
+A,02,72,dev,fazladan,3.0,,
+A,02,72,dev,kaçırılmış,,,55.0
+A,02,72,dev,kaçırılmış,,,59.0
+A,02,72,dev,kaçırılmış,,,62.0
+A,02,72,dev,parçalanmış,,1.0,
+A,02,73,dev,fazladan,1.0,,
+A,02,73,dev,fazladan,4.0,,
+A,02,73,dev,kaçırılmış,,,55.0
+A,02,73,dev,kaçırılmış,,,59.0
+A,02,73,dev,kaçırılmış,,,62.0
+A,02,74,dev,fazladan,1.0,,
+A,02,74,dev,fazladan,4.0,,
+A,02,74,dev,kaçırılmış,,,55.0
+A,02,74,dev,kaçırılmış,,,59.0
+A,02,74,dev,kaçırılmış,,,62.0
+A,02,75,dev,fazladan,1.0,,
+A,02,75,dev,fazladan,4.0,,
+A,02,75,dev,fazladan,31.0,,
+A,02,75,dev,fazladan,32.0,,
+A,02,75,dev,kaçırılmış,,,55.0
+A,02,75,dev,kaçırılmış,,,59.0
+A,02,75,dev,kaçırılmış,,,62.0
+A,02,76,dev,fazladan,3.0,,
+A,02,76,dev,fazladan,4.0,,
+A,02,76,dev,kaçırılmış,,,55.0
+A,02,76,dev,kaçırılmış,,,59.0
+A,02,76,dev,kaçırılmış,,,62.0
+A,02,76,dev,parçalanmış,,1.0,
+A,02,77,dev,fazladan,2.0,,
+A,02,77,dev,fazladan,4.0,,
+A,02,77,dev,fazladan,5.0,,
+A,02,77,dev,kaçırılmış,,,55.0
+A,02,77,dev,kaçırılmış,,,59.0
+A,02,77,dev,kaçırılmış,,,62.0
+A,02,77,dev,parçalanmış,,1.0,
+A,02,78,dev,fazladan,1.0,,
+A,02,78,dev,fazladan,4.0,,
+A,02,78,dev,kaçırılmış,,,55.0
+A,02,78,dev,kaçırılmış,,,59.0
+A,02,78,dev,kaçırılmış,,,61.0
+A,02,78,dev,kaçırılmış,,,62.0
+A,02,78,dev,parçalanmış,,1.0,
+A,02,79,dev,fazladan,1.0,,
+A,02,79,dev,fazladan,4.0,,
+A,02,79,dev,kaçırılmış,,,21.0
+A,02,79,dev,kaçırılmış,,,55.0
+A,02,79,dev,kaçırılmış,,,59.0
+A,02,79,dev,kaçırılmış,,,62.0
+A,02,80,dev,fazladan,5.0,,
+A,02,80,dev,kaçırılmış,,,55.0
+A,02,80,dev,parçalanmış,,1.0,
+A,02,81,dev,fazladan,4.0,,
+A,02,81,dev,fazladan,30.0,,
+A,02,81,dev,kaçırılmış,,,55.0
+A,02,82,dev,fazladan,4.0,,
+A,02,82,dev,kaçırılmış,,,55.0
+A,02,83,dev,fazladan,3.0,,
+A,02,83,dev,fazladan,8.0,,
+A,02,83,dev,kaçırılmış,,,55.0
+A,02,83,dev,kaçırılmış,,,62.0
+A,02,83,dev,parçalanmış,,2.0,
+A,02,84,dev,fazladan,4.0,,
+A,02,84,dev,parçalanmış,,1.0,
+A,02,85,dev,fazladan,4.0,,
+A,02,85,dev,fazladan,31.0,,
+A,02,86,dev,fazladan,2.0,,
+A,02,86,dev,fazladan,5.0,,
+A,02,86,dev,fazladan,6.0,,
+A,02,86,dev,fazladan,7.0,,
+A,02,86,dev,fazladan,34.0,,
+A,02,86,dev,parçalanmış,,1.0,
+A,02,87,dev,fazladan,2.0,,
+A,02,87,dev,fazladan,6.0,,
+A,02,87,dev,fazladan,30.0,,
+A,02,87,dev,kaçırılmış,,,66.0
+A,02,87,dev,parçalanmış,,1.0,
+A,02,88,dev,fazladan,1.0,,
+A,02,88,dev,fazladan,4.0,,
+A,02,88,dev,kaçırılmış,,,32.0
+A,02,88,dev,kaçırılmış,,,62.0
+A,02,88,dev,kaçırılmış,,,66.0
+A,02,89,dev,fazladan,3.0,,
+A,02,89,dev,fazladan,5.0,,
+A,02,89,dev,kaçırılmış,,,66.0
+A,02,89,dev,parçalanmış,,1.0,
+A,02,90,dev,fazladan,1.0,,
+A,02,90,dev,fazladan,4.0,,
+A,02,90,dev,fazladan,30.0,,
+A,02,90,dev,kaçırılmış,,,66.0
+A,02,91,dev,fazladan,3.0,,
+A,02,91,dev,fazladan,23.0,,
+A,02,91,dev,kaçırılmış,,,66.0
+B,01,28,val,fazladan,5.0,,
+B,01,30,val,parçalanmış,,1.0,
+B,01,31,val,kaçırılmış,,,3.0
+B,01,32,val,kaçırılmış,,,3.0
+B,01,33,val,kaçırılmış,,,3.0
+B,01,34,val,kaçırılmış,,,3.0
+B,01,34,val,parçalanmış,,1.0,
+B,01,35,val,kaçırılmış,,,3.0
+B,01,36,val,kaçırılmış,,,3.0
+B,01,37,val,kaçırılmış,,,3.0
+B,01,43,dev,kaçırılmış,,,3.0
+B,01,44,dev,kaçırılmış,,,3.0
+B,01,45,dev,kaçırılmış,,,3.0
+B,01,46,dev,kaçırılmış,,,3.0
+B,01,46,dev,kaçırılmış,,,10.0
+B,01,47,dev,kaçırılmış,,,3.0
+B,01,47,dev,kaçırılmış,,,12.0
+B,01,47,dev,kaçırılmış,,,14.0
+B,01,48,dev,kaçırılmış,,,3.0
+B,01,48,dev,kaçırılmış,,,14.0
+B,01,49,dev,kaçırılmış,,,14.0
+B,01,50,dev,kaçırılmış,,,3.0
+B,01,51,dev,kaçırılmış,,,3.0
+B,01,51,dev,kaçırılmış,,,9.0
+B,01,52,dev,kaçırılmış,,,3.0
+B,01,53,dev,kaçırılmış,,,3.0
+B,01,55,dev,kaçırılmış,,,3.0
+B,01,56,dev,kaçırılmış,,,3.0
+B,01,57,dev,kaçırılmış,,,3.0
+B,01,58,dev,kaçırılmış,,,3.0
+B,01,59,dev,kaçırılmış,,,3.0
+B,01,60,dev,kaçırılmış,,,3.0
+B,01,61,dev,kaçırılmış,,,3.0
+B,01,62,dev,kaçırılmış,,,3.0
+B,01,63,dev,kaçırılmış,,,3.0
+B,01,64,dev,kaçırılmış,,,3.0
+B,01,65,dev,kaçırılmış,,,3.0
+B,01,66,dev,kaçırılmış,,,3.0
+B,01,67,dev,kaçırılmış,,,3.0
+B,01,68,dev,kaçırılmış,,,3.0
+B,01,69,dev,kaçırılmış,,,3.0
+B,01,70,dev,kaçırılmış,,,3.0
+B,01,71,dev,kaçırılmış,,,3.0
+B,01,72,dev,kaçırılmış,,,3.0
+B,01,73,dev,kaçırılmış,,,3.0
+B,01,74,dev,kaçırılmış,,,3.0
+B,01,75,dev,kaçırılmış,,,3.0
+B,01,76,dev,kaçırılmış,,,3.0
+B,01,77,dev,kaçırılmış,,,3.0
+B,01,78,dev,kaçırılmış,,,3.0
+B,01,79,dev,kaçırılmış,,,3.0
+B,01,80,dev,kaçırılmış,,,3.0
+B,01,81,dev,kaçırılmış,,,3.0
+B,01,82,dev,kaçırılmış,,,3.0
+B,01,83,dev,kaçırılmış,,,3.0
+B,01,84,dev,fazladan,6.0,,
+B,01,84,dev,kaçırılmış,,,3.0
+B,01,85,dev,kaçırılmış,,,3.0
+B,01,85,dev,kaçırılmış,,,35.0
+B,01,86,dev,kaçırılmış,,,3.0
+B,01,86,dev,kaçırılmış,,,35.0
+B,01,87,dev,kaçırılmış,,,3.0
+B,01,87,dev,kaçırılmış,,,35.0
+B,01,88,dev,kaçırılmış,,,3.0
+B,01,88,dev,kaçırılmış,,,35.0
+B,01,89,dev,kaçırılmış,,,2.0
+B,01,89,dev,kaçırılmış,,,3.0
+B,01,89,dev,kaçırılmış,,,35.0
+B,01,90,dev,kaçırılmış,,,2.0
+B,01,90,dev,kaçırılmış,,,3.0
+B,01,90,dev,kaçırılmış,,,35.0
+B,01,91,dev,kaçırılmış,,,2.0
+B,01,91,dev,kaçırılmış,,,3.0
+B,02,0,test,kaçırılmış,,,40.0
+B,02,1,test,kaçırılmış,,,40.0
+B,02,2,test,kaçırılmış,,,55.0
+B,02,3,test,kaçırılmış,,,39.0
+B,02,6,test,fazladan,19.0,,
+B,02,7,test,fazladan,2.0,,
+B,02,7,test,kaçırılmış,,,58.0
+B,02,8,test,fazladan,2.0,,
+B,02,8,test,kaçırılmış,,,58.0
+B,02,9,test,fazladan,2.0,,
+B,02,9,test,kaçırılmış,,,58.0
+B,02,10,test,fazladan,4.0,,
+B,02,11,test,fazladan,1.0,,
+B,02,11,test,kaçırılmış,,,30.0
+B,02,12,test,fazladan,5.0,,
+B,02,12,test,kaçırılmış,,,30.0
+B,02,13,test,fazladan,3.0,,
+B,02,13,test,fazladan,5.0,,
+B,02,14,test,fazladan,2.0,,
+B,02,14,test,kaçırılmış,,,58.0
+B,02,15,test,kaçırılmış,,,58.0
+B,02,16,test,fazladan,2.0,,
+B,02,22,val,fazladan,1.0,,
+B,02,22,val,fazladan,4.0,,
+B,02,23,val,fazladan,1.0,,
+B,02,24,val,fazladan,1.0,,
+B,02,24,val,fazladan,3.0,,
+B,02,25,val,fazladan,1.0,,
+B,02,25,val,kaçırılmış,,,61.0
+B,02,25,val,kaçırılmış,,,62.0
+B,02,26,val,kaçırılmış,,,61.0
+B,02,26,val,kaçırılmış,,,62.0
+B,02,27,val,kaçırılmış,,,61.0
+B,02,27,val,kaçırılmış,,,62.0
+B,02,28,val,fazladan,3.0,,
+B,02,28,val,kaçırılmış,,,61.0
+B,02,28,val,kaçırılmış,,,62.0
+B,02,29,val,kaçırılmış,,,61.0
+B,02,29,val,kaçırılmış,,,62.0
+B,02,30,val,kaçırılmış,,,61.0
+B,02,30,val,kaçırılmış,,,62.0
+B,02,31,val,kaçırılmış,,,61.0
+B,02,31,val,kaçırılmış,,,62.0
+B,02,32,val,kaçırılmış,,,61.0
+B,02,32,val,kaçırılmış,,,62.0
+B,02,33,val,kaçırılmış,,,52.0
+B,02,33,val,kaçırılmış,,,61.0
+B,02,33,val,kaçırılmış,,,62.0
+B,02,34,val,kaçırılmış,,,61.0
+B,02,34,val,kaçırılmış,,,62.0
+B,02,35,val,kaçırılmış,,,61.0
+B,02,35,val,kaçırılmış,,,62.0
+B,02,35,val,parçalanmış,,1.0,
+B,02,36,val,kaçırılmış,,,61.0
+B,02,36,val,kaçırılmış,,,62.0
+B,02,36,val,kaçırılmış,,,63.0
+B,02,37,val,kaçırılmış,,,61.0
+B,02,37,val,kaçırılmış,,,62.0
+B,02,37,val,kaçırılmış,,,63.0
+B,02,43,dev,kaçırılmış,,,5.0
+B,02,43,dev,kaçırılmış,,,61.0
+B,02,43,dev,kaçırılmış,,,62.0
+B,02,44,dev,kaçırılmış,,,61.0
+B,02,44,dev,kaçırılmış,,,62.0
+B,02,45,dev,kaçırılmış,,,61.0
+B,02,45,dev,kaçırılmış,,,62.0
+B,02,46,dev,fazladan,3.0,,
+B,02,46,dev,kaçırılmış,,,61.0
+B,02,46,dev,kaçırılmış,,,62.0
+B,02,46,dev,kaçırılmış,,,64.0
+B,02,47,dev,kaçırılmış,,,61.0
+B,02,47,dev,kaçırılmış,,,62.0
+B,02,48,dev,fazladan,4.0,,
+B,02,48,dev,kaçırılmış,,,54.0
+B,02,48,dev,kaçırılmış,,,61.0
+B,02,48,dev,kaçırılmış,,,62.0
+B,02,48,dev,kaçırılmış,,,67.0
+B,02,49,dev,kaçırılmış,,,61.0
+B,02,49,dev,kaçırılmış,,,62.0
+B,02,49,dev,kaçırılmış,,,67.0
+B,02,49,dev,parçalanmış,,1.0,
+B,02,50,dev,kaçırılmış,,,61.0
+B,02,50,dev,kaçırılmış,,,62.0
+B,02,50,dev,kaçırılmış,,,67.0
+B,02,51,dev,kaçırılmış,,,61.0
+B,02,51,dev,kaçırılmış,,,62.0
+B,02,52,dev,kaçırılmış,,,61.0
+B,02,52,dev,kaçırılmış,,,62.0
+B,02,53,dev,kaçırılmış,,,61.0
+B,02,53,dev,kaçırılmış,,,62.0
+B,02,54,dev,kaçırılmış,,,59.0
+B,02,54,dev,kaçırılmış,,,61.0
+B,02,54,dev,kaçırılmış,,,62.0
+B,02,55,dev,kaçırılmış,,,59.0
+B,02,55,dev,kaçırılmış,,,61.0
+B,02,55,dev,kaçırılmış,,,62.0
+B,02,56,dev,kaçırılmış,,,59.0
+B,02,56,dev,kaçırılmış,,,61.0
+B,02,56,dev,kaçırılmış,,,62.0
+B,02,57,dev,kaçırılmış,,,61.0
+B,02,57,dev,kaçırılmış,,,62.0
+B,02,58,dev,kaçırılmış,,,61.0
+B,02,58,dev,kaçırılmış,,,62.0
+B,02,59,dev,kaçırılmış,,,61.0
+B,02,59,dev,kaçırılmış,,,62.0
+B,02,60,dev,kaçırılmış,,,61.0
+B,02,60,dev,kaçırılmış,,,62.0
+B,02,61,dev,kaçırılmış,,,61.0
+B,02,61,dev,kaçırılmış,,,62.0
+B,02,62,dev,kaçırılmış,,,20.0
+B,02,62,dev,kaçırılmış,,,61.0
+B,02,62,dev,kaçırılmış,,,62.0
+B,02,63,dev,kaçırılmış,,,62.0
+B,02,64,dev,kaçırılmış,,,59.0
+B,02,64,dev,kaçırılmış,,,61.0
+B,02,64,dev,kaçırılmış,,,62.0
+B,02,65,dev,kaçırılmış,,,59.0
+B,02,65,dev,kaçırılmış,,,62.0
+B,02,66,dev,kaçırılmış,,,59.0
+B,02,66,dev,kaçırılmış,,,62.0
+B,02,67,dev,kaçırılmış,,,59.0
+B,02,67,dev,kaçırılmış,,,62.0
+B,02,67,dev,parçalanmış,,1.0,
+B,02,68,dev,kaçırılmış,,,59.0
+B,02,68,dev,kaçırılmış,,,62.0
+B,02,69,dev,kaçırılmış,,,59.0
+B,02,69,dev,kaçırılmış,,,61.0
+B,02,69,dev,kaçırılmış,,,62.0
+B,02,70,dev,kaçırılmış,,,59.0
+B,02,70,dev,kaçırılmış,,,61.0
+B,02,70,dev,kaçırılmış,,,62.0
+B,02,71,dev,kaçırılmış,,,59.0
+B,02,71,dev,kaçırılmış,,,61.0
+B,02,71,dev,kaçırılmış,,,62.0
+B,02,72,dev,kaçırılmış,,,59.0
+B,02,72,dev,kaçırılmış,,,61.0
+B,02,72,dev,kaçırılmış,,,62.0
+B,02,73,dev,kaçırılmış,,,59.0
+B,02,73,dev,kaçırılmış,,,61.0
+B,02,73,dev,kaçırılmış,,,62.0
+B,02,74,dev,kaçırılmış,,,59.0
+B,02,74,dev,kaçırılmış,,,61.0
+B,02,74,dev,kaçırılmış,,,62.0
+B,02,75,dev,kaçırılmış,,,59.0
+B,02,75,dev,kaçırılmış,,,61.0
+B,02,75,dev,kaçırılmış,,,62.0
+B,02,76,dev,kaçırılmış,,,59.0
+B,02,76,dev,kaçırılmış,,,61.0
+B,02,76,dev,kaçırılmış,,,62.0
+B,02,77,dev,kaçırılmış,,,59.0
+B,02,77,dev,kaçırılmış,,,61.0
+B,02,77,dev,kaçırılmış,,,62.0
+B,02,78,dev,fazladan,1.0,,
+B,02,78,dev,kaçırılmış,,,59.0
+B,02,78,dev,kaçırılmış,,,61.0
+B,02,78,dev,kaçırılmış,,,62.0
+B,02,78,dev,parçalanmış,,1.0,
+B,02,79,dev,kaçırılmış,,,21.0
+B,02,79,dev,kaçırılmış,,,59.0
+B,02,79,dev,kaçırılmış,,,61.0
+B,02,79,dev,kaçırılmış,,,62.0
+B,02,80,dev,kaçırılmış,,,61.0
+B,02,80,dev,kaçırılmış,,,62.0
+B,02,81,dev,kaçırılmış,,,61.0
+B,02,81,dev,kaçırılmış,,,62.0
+B,02,82,dev,kaçırılmış,,,61.0
+B,02,82,dev,kaçırılmış,,,62.0
+B,02,83,dev,kaçırılmış,,,33.0
+B,02,83,dev,kaçırılmış,,,55.0
+B,02,83,dev,kaçırılmış,,,61.0
+B,02,83,dev,kaçırılmış,,,62.0
+B,02,84,dev,kaçırılmış,,,33.0
+B,02,84,dev,kaçırılmış,,,61.0
+B,02,84,dev,kaçırılmış,,,62.0
+B,02,85,dev,kaçırılmış,,,61.0
+B,02,85,dev,kaçırılmış,,,62.0
+B,02,85,dev,kaçırılmış,,,68.0
+B,02,86,dev,kaçırılmış,,,61.0
+B,02,86,dev,kaçırılmış,,,62.0
+B,02,87,dev,kaçırılmış,,,61.0
+B,02,87,dev,kaçırılmış,,,62.0
+B,02,87,dev,kaçırılmış,,,66.0
+B,02,88,dev,kaçırılmış,,,32.0
+B,02,88,dev,kaçırılmış,,,61.0
+B,02,88,dev,kaçırılmış,,,62.0
+B,02,88,dev,kaçırılmış,,,66.0
+B,02,88,dev,kaçırılmış,,,68.0
+B,02,89,dev,kaçırılmış,,,32.0
+B,02,89,dev,kaçırılmış,,,61.0
+B,02,89,dev,kaçırılmış,,,62.0
+B,02,89,dev,kaçırılmış,,,66.0
+B,02,89,dev,kaçırılmış,,,68.0
+B,02,90,dev,kaçırılmış,,,32.0
+B,02,90,dev,kaçırılmış,,,61.0
+B,02,90,dev,kaçırılmış,,,66.0
+B,02,90,dev,kaçırılmış,,,68.0
+B,02,91,dev,kaçırılmış,,,32.0
+B,02,91,dev,kaçırılmış,,,61.0
+B,02,91,dev,kaçırılmış,,,66.0
+B,02,91,dev,kaçırılmış,,,68.0
+A,01,0,test,yanlış sınıf (D07),12.0,,
+A,01,0,test,yanlış sınıf (D07),13.0,,
+A,01,0,test,yanlış sınıf (D07),15.0,,
+A,01,0,test,yanlış sınıf (D07),16.0,,
+A,01,0,test,yanlış sınıf (D07),17.0,,
+A,01,0,test,yanlış sınıf (D07),19.0,,
+A,01,0,test,yanlış sınıf (D07),20.0,,
+A,01,0,test,yanlış sınıf (D07),21.0,,
+A,01,0,test,yanlış sınıf (D07),22.0,,
+A,01,1,test,yanlış sınıf (D07),7.0,,
+A,01,1,test,yanlış sınıf (D07),13.0,,
+A,01,1,test,yanlış sınıf (D07),16.0,,
+A,01,1,test,yanlış sınıf (D07),17.0,,
+A,01,1,test,yanlış sınıf (D07),18.0,,
+A,01,1,test,yanlış sınıf (D07),20.0,,
+A,01,1,test,yanlış sınıf (D07),21.0,,
+A,01,1,test,yanlış sınıf (D07),22.0,,
+A,01,1,test,yanlış sınıf (D07),23.0,,
+A,01,1,test,yanlış sınıf (D07),24.0,,
+A,01,2,test,yanlış sınıf (D07),7.0,,
+A,01,2,test,yanlış sınıf (D07),13.0,,
+A,01,2,test,yanlış sınıf (D07),16.0,,
+A,01,2,test,yanlış sınıf (D07),17.0,,
+A,01,2,test,yanlış sınıf (D07),18.0,,
+A,01,2,test,yanlış sınıf (D07),20.0,,
+A,01,2,test,yanlış sınıf (D07),21.0,,
+A,01,2,test,yanlış sınıf (D07),22.0,,
+A,01,2,test,yanlış sınıf (D07),23.0,,
+A,01,2,test,yanlış sınıf (D07),24.0,,
+A,01,3,test,yanlış sınıf (D07),3.0,,
+A,01,3,test,yanlış sınıf (D07),8.0,,
+A,01,3,test,yanlış sınıf (D07),14.0,,
+A,01,3,test,yanlış sınıf (D07),15.0,,
+A,01,3,test,yanlış sınıf (D07),17.0,,
+A,01,3,test,yanlış sınıf (D07),18.0,,
+A,01,3,test,yanlış sınıf (D07),19.0,,
+A,01,3,test,yanlış sınıf (D07),21.0,,
+A,01,3,test,yanlış sınıf (D07),22.0,,
+A,01,3,test,yanlış sınıf (D07),23.0,,
+A,01,3,test,yanlış sınıf (D07),24.0,,
+A,01,3,test,yanlış sınıf (D07),25.0,,
+A,01,4,test,yanlış sınıf (D07),12.0,,
+A,01,4,test,yanlış sınıf (D07),15.0,,
+A,01,4,test,yanlış sınıf (D07),16.0,,
+A,01,4,test,yanlış sınıf (D07),17.0,,
+A,01,4,test,yanlış sınıf (D07),19.0,,
+A,01,4,test,yanlış sınıf (D07),20.0,,
+A,01,4,test,yanlış sınıf (D07),21.0,,
+A,01,4,test,yanlış sınıf (D07),22.0,,
+A,01,4,test,yanlış sınıf (D07),23.0,,
+A,01,5,test,yanlış sınıf (D07),12.0,,
+A,01,5,test,yanlış sınıf (D07),15.0,,
+A,01,5,test,yanlış sınıf (D07),16.0,,
+A,01,5,test,yanlış sınıf (D07),17.0,,
+A,01,5,test,yanlış sınıf (D07),18.0,,
+A,01,5,test,yanlış sınıf (D07),20.0,,
+A,01,5,test,yanlış sınıf (D07),21.0,,
+A,01,5,test,yanlış sınıf (D07),22.0,,
+A,01,5,test,yanlış sınıf (D07),23.0,,
+A,01,5,test,yanlış sınıf (D07),24.0,,
+A,01,6,test,yanlış sınıf (D07),15.0,,
+A,01,6,test,yanlış sınıf (D07),16.0,,
+A,01,6,test,yanlış sınıf (D07),17.0,,
+A,01,6,test,yanlış sınıf (D07),18.0,,
+A,01,6,test,yanlış sınıf (D07),20.0,,
+A,01,6,test,yanlış sınıf (D07),21.0,,
+A,01,6,test,yanlış sınıf (D07),22.0,,
+A,01,6,test,yanlış sınıf (D07),23.0,,
+A,01,6,test,yanlış sınıf (D07),24.0,,
+A,01,7,test,yanlış sınıf (D07),3.0,,
+A,01,7,test,yanlış sınıf (D07),8.0,,
+A,01,7,test,yanlış sınıf (D07),14.0,,
+A,01,7,test,yanlış sınıf (D07),17.0,,
+A,01,7,test,yanlış sınıf (D07),18.0,,
+A,01,7,test,yanlış sınıf (D07),19.0,,
+A,01,7,test,yanlış sınıf (D07),20.0,,
+A,01,7,test,yanlış sınıf (D07),22.0,,
+A,01,7,test,yanlış sınıf (D07),23.0,,
+A,01,7,test,yanlış sınıf (D07),24.0,,
+A,01,7,test,yanlış sınıf (D07),25.0,,
+A,01,8,test,yanlış sınıf (D07),7.0,,
+A,01,8,test,yanlış sınıf (D07),16.0,,
+A,01,8,test,yanlış sınıf (D07),17.0,,
+A,01,8,test,yanlış sınıf (D07),18.0,,
+A,01,8,test,yanlış sınıf (D07),20.0,,
+A,01,8,test,yanlış sınıf (D07),21.0,,
+A,01,8,test,yanlış sınıf (D07),22.0,,
+A,01,8,test,yanlış sınıf (D07),23.0,,
+A,01,8,test,yanlış sınıf (D07),24.0,,
+A,01,9,test,yanlış sınıf (D07),7.0,,
+A,01,9,test,yanlış sınıf (D07),9.0,,
+A,01,9,test,yanlış sınıf (D07),12.0,,
+A,01,9,test,yanlış sınıf (D07),16.0,,
+A,01,9,test,yanlış sınıf (D07),17.0,,
+A,01,9,test,yanlış sınıf (D07),18.0,,
+A,01,9,test,yanlış sınıf (D07),20.0,,
+A,01,9,test,yanlış sınıf (D07),21.0,,
+A,01,9,test,yanlış sınıf (D07),22.0,,
+A,01,9,test,yanlış sınıf (D07),23.0,,
+A,01,9,test,yanlış sınıf (D07),24.0,,
+A,01,9,test,yanlış sınıf (D07),25.0,,
+A,01,10,test,yanlış sınıf (D07),8.0,,
+A,01,10,test,yanlış sınıf (D07),15.0,,
+A,01,10,test,yanlış sınıf (D07),16.0,,
+A,01,10,test,yanlış sınıf (D07),17.0,,
+A,01,10,test,yanlış sınıf (D07),18.0,,
+A,01,10,test,yanlış sınıf (D07),20.0,,
+A,01,10,test,yanlış sınıf (D07),21.0,,
+A,01,10,test,yanlış sınıf (D07),22.0,,
+A,01,10,test,yanlış sınıf (D07),23.0,,
+A,01,10,test,yanlış sınıf (D07),24.0,,
+A,01,11,test,yanlış sınıf (D07),8.0,,
+A,01,11,test,yanlış sınıf (D07),15.0,,
+A,01,11,test,yanlış sınıf (D07),16.0,,
+A,01,11,test,yanlış sınıf (D07),17.0,,
+A,01,11,test,yanlış sınıf (D07),18.0,,
+A,01,11,test,yanlış sınıf (D07),20.0,,
+A,01,11,test,yanlış sınıf (D07),21.0,,
+A,01,11,test,yanlış sınıf (D07),22.0,,
+A,01,11,test,yanlış sınıf (D07),23.0,,
+A,01,12,test,yanlış sınıf (D07),15.0,,
+A,01,12,test,yanlış sınıf (D07),16.0,,
+A,01,12,test,yanlış sınıf (D07),17.0,,
+A,01,12,test,yanlış sınıf (D07),18.0,,
+A,01,12,test,yanlış sınıf (D07),20.0,,
+A,01,12,test,yanlış sınıf (D07),21.0,,
+A,01,12,test,yanlış sınıf (D07),22.0,,
+A,01,12,test,yanlış sınıf (D07),23.0,,
+A,01,12,test,yanlış sınıf (D07),24.0,,
+A,01,13,test,yanlış sınıf (D07),8.0,,
+A,01,13,test,yanlış sınıf (D07),15.0,,
+A,01,13,test,yanlış sınıf (D07),16.0,,
+A,01,13,test,yanlış sınıf (D07),17.0,,
+A,01,13,test,yanlış sınıf (D07),19.0,,
+A,01,13,test,yanlış sınıf (D07),20.0,,
+A,01,13,test,yanlış sınıf (D07),21.0,,
+A,01,13,test,yanlış sınıf (D07),22.0,,
+A,01,13,test,yanlış sınıf (D07),23.0,,
+A,01,13,test,yanlış sınıf (D07),24.0,,
+A,01,13,test,yanlış sınıf (D07),25.0,,
+A,01,14,test,yanlış sınıf (D07),9.0,,
+A,01,14,test,yanlış sınıf (D07),15.0,,
+A,01,14,test,yanlış sınıf (D07),16.0,,
+A,01,14,test,yanlış sınıf (D07),17.0,,
+A,01,14,test,yanlış sınıf (D07),19.0,,
+A,01,14,test,yanlış sınıf (D07),20.0,,
+A,01,14,test,yanlış sınıf (D07),21.0,,
+A,01,14,test,yanlış sınıf (D07),22.0,,
+A,01,14,test,yanlış sınıf (D07),23.0,,
+A,01,14,test,yanlış sınıf (D07),24.0,,
+A,01,15,test,yanlış sınıf (D07),8.0,,
+A,01,15,test,yanlış sınıf (D07),15.0,,
+A,01,15,test,yanlış sınıf (D07),16.0,,
+A,01,15,test,yanlış sınıf (D07),17.0,,
+A,01,15,test,yanlış sınıf (D07),19.0,,
+A,01,15,test,yanlış sınıf (D07),20.0,,
+A,01,15,test,yanlış sınıf (D07),21.0,,
+A,01,15,test,yanlış sınıf (D07),22.0,,
+A,01,15,test,yanlış sınıf (D07),23.0,,
+A,01,16,test,yanlış sınıf (D07),8.0,,
+A,01,16,test,yanlış sınıf (D07),15.0,,
+A,01,16,test,yanlış sınıf (D07),16.0,,
+A,01,16,test,yanlış sınıf (D07),17.0,,
+A,01,16,test,yanlış sınıf (D07),19.0,,
+A,01,16,test,yanlış sınıf (D07),20.0,,
+A,01,16,test,yanlış sınıf (D07),21.0,,
+A,01,16,test,yanlış sınıf (D07),22.0,,
+A,01,16,test,yanlış sınıf (D07),23.0,,
+A,01,16,test,yanlış sınıf (D07),24.0,,
+A,02,0,test,yanlış sınıf (D07),1.0,,
+A,02,0,test,yanlış sınıf (D07),5.0,,
+A,02,0,test,yanlış sınıf (D07),6.0,,
+A,02,0,test,yanlış sınıf (D07),7.0,,
+A,02,0,test,yanlış sınıf (D07),8.0,,
+A,02,0,test,yanlış sınıf (D07),18.0,,
+A,02,0,test,yanlış sınıf (D07),21.0,,
+A,02,0,test,yanlış sınıf (D07),22.0,,
+A,02,1,test,yanlış sınıf (D07),3.0,,
+A,02,1,test,yanlış sınıf (D07),8.0,,
+A,02,1,test,yanlış sınıf (D07),9.0,,
+A,02,1,test,yanlış sınıf (D07),10.0,,
+A,02,1,test,yanlış sınıf (D07),12.0,,
+A,02,1,test,yanlış sınıf (D07),21.0,,
+A,02,1,test,yanlış sınıf (D07),24.0,,
+A,02,1,test,yanlış sınıf (D07),25.0,,
+A,02,2,test,yanlış sınıf (D07),3.0,,
+A,02,2,test,yanlış sınıf (D07),7.0,,
+A,02,2,test,yanlış sınıf (D07),8.0,,
+A,02,2,test,yanlış sınıf (D07),9.0,,
+A,02,2,test,yanlış sınıf (D07),11.0,,
+A,02,2,test,yanlış sınıf (D07),21.0,,
+A,02,2,test,yanlış sınıf (D07),23.0,,
+A,02,2,test,yanlış sınıf (D07),24.0,,
+A,02,3,test,yanlış sınıf (D07),4.0,,
+A,02,3,test,yanlış sınıf (D07),7.0,,
+A,02,3,test,yanlış sınıf (D07),8.0,,
+A,02,3,test,yanlış sınıf (D07),9.0,,
+A,02,3,test,yanlış sınıf (D07),11.0,,
+A,02,3,test,yanlış sınıf (D07),21.0,,
+A,02,3,test,yanlış sınıf (D07),23.0,,
+A,02,3,test,yanlış sınıf (D07),24.0,,
+A,02,4,test,yanlış sınıf (D07),5.0,,
+A,02,4,test,yanlış sınıf (D07),9.0,,
+A,02,4,test,yanlış sınıf (D07),10.0,,
+A,02,4,test,yanlış sınıf (D07),11.0,,
+A,02,4,test,yanlış sınıf (D07),14.0,,
+A,02,4,test,yanlış sınıf (D07),23.0,,
+A,02,4,test,yanlış sınıf (D07),25.0,,
+A,02,4,test,yanlış sınıf (D07),26.0,,
+A,02,5,test,yanlış sınıf (D07),3.0,,
+A,02,5,test,yanlış sınıf (D07),8.0,,
+A,02,5,test,yanlış sınıf (D07),9.0,,
+A,02,5,test,yanlış sınıf (D07),10.0,,
+A,02,5,test,yanlış sınıf (D07),13.0,,
+A,02,5,test,yanlış sınıf (D07),23.0,,
+A,02,5,test,yanlış sınıf (D07),25.0,,
+A,02,5,test,yanlış sınıf (D07),26.0,,
+A,02,6,test,yanlış sınıf (D07),3.0,,
+A,02,6,test,yanlış sınıf (D07),8.0,,
+A,02,6,test,yanlış sınıf (D07),9.0,,
+A,02,6,test,yanlış sınıf (D07),10.0,,
+A,02,6,test,yanlış sınıf (D07),12.0,,
+A,02,6,test,yanlış sınıf (D07),23.0,,
+A,02,6,test,yanlış sınıf (D07),25.0,,
+A,02,6,test,yanlış sınıf (D07),26.0,,
+A,02,7,test,yanlış sınıf (D07),2.0,,
+A,02,7,test,yanlış sınıf (D07),7.0,,
+A,02,7,test,yanlış sınıf (D07),8.0,,
+A,02,7,test,yanlış sınıf (D07),9.0,,
+A,02,7,test,yanlış sınıf (D07),12.0,,
+A,02,7,test,yanlış sınıf (D07),21.0,,
+A,02,7,test,yanlış sınıf (D07),23.0,,
+A,02,7,test,yanlış sınıf (D07),24.0,,
+A,02,8,test,yanlış sınıf (D07),2.0,,
+A,02,8,test,yanlış sınıf (D07),5.0,,
+A,02,8,test,yanlış sınıf (D07),6.0,,
+A,02,8,test,yanlış sınıf (D07),7.0,,
+A,02,8,test,yanlış sınıf (D07),10.0,,
+A,02,8,test,yanlış sınıf (D07),18.0,,
+A,02,8,test,yanlış sınıf (D07),21.0,,
+A,02,8,test,yanlış sınıf (D07),22.0,,
+A,02,9,test,yanlış sınıf (D07),3.0,,
+A,02,9,test,yanlış sınıf (D07),6.0,,
+A,02,9,test,yanlış sınıf (D07),7.0,,
+A,02,9,test,yanlış sınıf (D07),8.0,,
+A,02,9,test,yanlış sınıf (D07),11.0,,
+A,02,9,test,yanlış sınıf (D07),20.0,,
+A,02,9,test,yanlış sınıf (D07),22.0,,
+A,02,9,test,yanlış sınıf (D07),23.0,,
+A,02,10,test,yanlış sınıf (D07),3.0,,
+A,02,10,test,yanlış sınıf (D07),7.0,,
+A,02,10,test,yanlış sınıf (D07),8.0,,
+A,02,10,test,yanlış sınıf (D07),9.0,,
+A,02,10,test,yanlış sınıf (D07),12.0,,
+A,02,10,test,yanlış sınıf (D07),20.0,,
+A,02,10,test,yanlış sınıf (D07),22.0,,
+A,02,10,test,yanlış sınıf (D07),23.0,,
+A,02,11,test,yanlış sınıf (D07),4.0,,
+A,02,11,test,yanlış sınıf (D07),8.0,,
+A,02,11,test,yanlış sınıf (D07),9.0,,
+A,02,11,test,yanlış sınıf (D07),10.0,,
+A,02,11,test,yanlış sınıf (D07),13.0,,
+A,02,11,test,yanlış sınıf (D07),21.0,,
+A,02,11,test,yanlış sınıf (D07),23.0,,
+A,02,11,test,yanlış sınıf (D07),24.0,,
+A,02,12,test,yanlış sınıf (D07),6.0,,
+A,02,12,test,yanlış sınıf (D07),10.0,,
+A,02,12,test,yanlış sınıf (D07),11.0,,
+A,02,12,test,yanlış sınıf (D07),12.0,,
+A,02,12,test,yanlış sınıf (D07),14.0,,
+A,02,12,test,yanlış sınıf (D07),23.0,,
+A,02,12,test,yanlış sınıf (D07),25.0,,
+A,02,12,test,yanlış sınıf (D07),26.0,,
+A,02,13,test,yanlış sınıf (D07),2.0,,
+A,02,13,test,yanlış sınıf (D07),7.0,,
+A,02,13,test,yanlış sınıf (D07),8.0,,
+A,02,13,test,yanlış sınıf (D07),9.0,,
+A,02,13,test,yanlış sınıf (D07),11.0,,
+A,02,13,test,yanlış sınıf (D07),20.0,,
+A,02,13,test,yanlış sınıf (D07),22.0,,
+A,02,13,test,yanlış sınıf (D07),23.0,,
+A,02,14,test,yanlış sınıf (D07),3.0,,
+A,02,14,test,yanlış sınıf (D07),7.0,,
+A,02,14,test,yanlış sınıf (D07),8.0,,
+A,02,14,test,yanlış sınıf (D07),9.0,,
+A,02,14,test,yanlış sınıf (D07),12.0,,
+A,02,14,test,yanlış sınıf (D07),20.0,,
+A,02,14,test,yanlış sınıf (D07),22.0,,
+A,02,14,test,yanlış sınıf (D07),23.0,,
+A,02,15,test,yanlış sınıf (D07),3.0,,
+A,02,15,test,yanlış sınıf (D07),7.0,,
+A,02,15,test,yanlış sınıf (D07),8.0,,
+A,02,15,test,yanlış sınıf (D07),9.0,,
+A,02,15,test,yanlış sınıf (D07),11.0,,
+A,02,15,test,yanlış sınıf (D07),20.0,,
+A,02,15,test,yanlış sınıf (D07),23.0,,
+A,02,15,test,yanlış sınıf (D07),24.0,,
+A,02,16,test,yanlış sınıf (D07),5.0,,
+A,02,16,test,yanlış sınıf (D07),8.0,,
+A,02,16,test,yanlış sınıf (D07),9.0,,
+A,02,16,test,yanlış sınıf (D07),10.0,,
+A,02,16,test,yanlış sınıf (D07),13.0,,
+A,02,16,test,yanlış sınıf (D07),22.0,,
+A,02,16,test,yanlış sınıf (D07),24.0,,
+A,02,16,test,yanlış sınıf (D07),25.0,,
+B,01,0,test,yanlış sınıf (D07),12.0,,
+B,01,0,test,yanlış sınıf (D07),13.0,,
+B,01,0,test,yanlış sınıf (D07),15.0,,
+B,01,0,test,yanlış sınıf (D07),16.0,,
+B,01,0,test,yanlış sınıf (D07),17.0,,
+B,01,0,test,yanlış sınıf (D07),19.0,,
+B,01,0,test,yanlış sınıf (D07),20.0,,
+B,01,0,test,yanlış sınıf (D07),21.0,,
+B,01,0,test,yanlış sınıf (D07),22.0,,
+B,01,0,test,yanlış sınıf (D07),23.0,,
+B,01,1,test,yanlış sınıf (D07),12.0,,
+B,01,1,test,yanlış sınıf (D07),13.0,,
+B,01,1,test,yanlış sınıf (D07),15.0,,
+B,01,1,test,yanlış sınıf (D07),16.0,,
+B,01,1,test,yanlış sınıf (D07),17.0,,
+B,01,1,test,yanlış sınıf (D07),19.0,,
+B,01,1,test,yanlış sınıf (D07),20.0,,
+B,01,1,test,yanlış sınıf (D07),21.0,,
+B,01,1,test,yanlış sınıf (D07),22.0,,
+B,01,1,test,yanlış sınıf (D07),23.0,,
+B,01,2,test,yanlış sınıf (D07),12.0,,
+B,01,2,test,yanlış sınıf (D07),13.0,,
+B,01,2,test,yanlış sınıf (D07),15.0,,
+B,01,2,test,yanlış sınıf (D07),16.0,,
+B,01,2,test,yanlış sınıf (D07),17.0,,
+B,01,2,test,yanlış sınıf (D07),19.0,,
+B,01,2,test,yanlış sınıf (D07),20.0,,
+B,01,2,test,yanlış sınıf (D07),21.0,,
+B,01,2,test,yanlış sınıf (D07),22.0,,
+B,01,2,test,yanlış sınıf (D07),23.0,,
+B,01,3,test,yanlış sınıf (D07),12.0,,
+B,01,3,test,yanlış sınıf (D07),13.0,,
+B,01,3,test,yanlış sınıf (D07),15.0,,
+B,01,3,test,yanlış sınıf (D07),16.0,,
+B,01,3,test,yanlış sınıf (D07),17.0,,
+B,01,3,test,yanlış sınıf (D07),19.0,,
+B,01,3,test,yanlış sınıf (D07),20.0,,
+B,01,3,test,yanlış sınıf (D07),21.0,,
+B,01,3,test,yanlış sınıf (D07),22.0,,
+B,01,3,test,yanlış sınıf (D07),23.0,,
+B,01,4,test,yanlış sınıf (D07),12.0,,
+B,01,4,test,yanlış sınıf (D07),13.0,,
+B,01,4,test,yanlış sınıf (D07),15.0,,
+B,01,4,test,yanlış sınıf (D07),16.0,,
+B,01,4,test,yanlış sınıf (D07),17.0,,
+B,01,4,test,yanlış sınıf (D07),19.0,,
+B,01,4,test,yanlış sınıf (D07),20.0,,
+B,01,4,test,yanlış sınıf (D07),21.0,,
+B,01,4,test,yanlış sınıf (D07),22.0,,
+B,01,4,test,yanlış sınıf (D07),23.0,,
+B,01,5,test,yanlış sınıf (D07),12.0,,
+B,01,5,test,yanlış sınıf (D07),13.0,,
+B,01,5,test,yanlış sınıf (D07),15.0,,
+B,01,5,test,yanlış sınıf (D07),16.0,,
+B,01,5,test,yanlış sınıf (D07),17.0,,
+B,01,5,test,yanlış sınıf (D07),19.0,,
+B,01,5,test,yanlış sınıf (D07),20.0,,
+B,01,5,test,yanlış sınıf (D07),21.0,,
+B,01,5,test,yanlış sınıf (D07),22.0,,
+B,01,5,test,yanlış sınıf (D07),23.0,,
+B,01,6,test,yanlış sınıf (D07),12.0,,
+B,01,6,test,yanlış sınıf (D07),13.0,,
+B,01,6,test,yanlış sınıf (D07),15.0,,
+B,01,6,test,yanlış sınıf (D07),16.0,,
+B,01,6,test,yanlış sınıf (D07),17.0,,
+B,01,6,test,yanlış sınıf (D07),19.0,,
+B,01,6,test,yanlış sınıf (D07),20.0,,
+B,01,6,test,yanlış sınıf (D07),21.0,,
+B,01,6,test,yanlış sınıf (D07),22.0,,
+B,01,6,test,yanlış sınıf (D07),23.0,,
+B,01,7,test,yanlış sınıf (D07),12.0,,
+B,01,7,test,yanlış sınıf (D07),13.0,,
+B,01,7,test,yanlış sınıf (D07),15.0,,
+B,01,7,test,yanlış sınıf (D07),16.0,,
+B,01,7,test,yanlış sınıf (D07),17.0,,
+B,01,7,test,yanlış sınıf (D07),19.0,,
+B,01,7,test,yanlış sınıf (D07),20.0,,
+B,01,7,test,yanlış sınıf (D07),21.0,,
+B,01,7,test,yanlış sınıf (D07),22.0,,
+B,01,7,test,yanlış sınıf (D07),23.0,,
+B,01,8,test,yanlış sınıf (D07),6.0,,
+B,01,8,test,yanlış sınıf (D07),12.0,,
+B,01,8,test,yanlış sınıf (D07),13.0,,
+B,01,8,test,yanlış sınıf (D07),15.0,,
+B,01,8,test,yanlış sınıf (D07),16.0,,
+B,01,8,test,yanlış sınıf (D07),17.0,,
+B,01,8,test,yanlış sınıf (D07),19.0,,
+B,01,8,test,yanlış sınıf (D07),20.0,,
+B,01,8,test,yanlış sınıf (D07),21.0,,
+B,01,8,test,yanlış sınıf (D07),22.0,,
+B,01,8,test,yanlış sınıf (D07),23.0,,
+B,01,9,test,yanlış sınıf (D07),8.0,,
+B,01,9,test,yanlış sınıf (D07),11.0,,
+B,01,9,test,yanlış sınıf (D07),13.0,,
+B,01,9,test,yanlış sınıf (D07),15.0,,
+B,01,9,test,yanlış sınıf (D07),16.0,,
+B,01,9,test,yanlış sınıf (D07),17.0,,
+B,01,9,test,yanlış sınıf (D07),19.0,,
+B,01,9,test,yanlış sınıf (D07),20.0,,
+B,01,9,test,yanlış sınıf (D07),21.0,,
+B,01,9,test,yanlış sınıf (D07),22.0,,
+B,01,9,test,yanlış sınıf (D07),23.0,,
+B,01,10,test,yanlış sınıf (D07),8.0,,
+B,01,10,test,yanlış sınıf (D07),11.0,,
+B,01,10,test,yanlış sınıf (D07),13.0,,
+B,01,10,test,yanlış sınıf (D07),15.0,,
+B,01,10,test,yanlış sınıf (D07),16.0,,
+B,01,10,test,yanlış sınıf (D07),17.0,,
+B,01,10,test,yanlış sınıf (D07),19.0,,
+B,01,10,test,yanlış sınıf (D07),20.0,,
+B,01,10,test,yanlış sınıf (D07),21.0,,
+B,01,10,test,yanlış sınıf (D07),22.0,,
+B,01,10,test,yanlış sınıf (D07),23.0,,
+B,01,11,test,yanlış sınıf (D07),8.0,,
+B,01,11,test,yanlış sınıf (D07),11.0,,
+B,01,11,test,yanlış sınıf (D07),13.0,,
+B,01,11,test,yanlış sınıf (D07),15.0,,
+B,01,11,test,yanlış sınıf (D07),16.0,,
+B,01,11,test,yanlış sınıf (D07),17.0,,
+B,01,11,test,yanlış sınıf (D07),19.0,,
+B,01,11,test,yanlış sınıf (D07),20.0,,
+B,01,11,test,yanlış sınıf (D07),21.0,,
+B,01,11,test,yanlış sınıf (D07),22.0,,
+B,01,11,test,yanlış sınıf (D07),23.0,,
+B,01,12,test,yanlış sınıf (D07),8.0,,
+B,01,12,test,yanlış sınıf (D07),11.0,,
+B,01,12,test,yanlış sınıf (D07),13.0,,
+B,01,12,test,yanlış sınıf (D07),15.0,,
+B,01,12,test,yanlış sınıf (D07),16.0,,
+B,01,12,test,yanlış sınıf (D07),17.0,,
+B,01,12,test,yanlış sınıf (D07),19.0,,
+B,01,12,test,yanlış sınıf (D07),20.0,,
+B,01,12,test,yanlış sınıf (D07),21.0,,
+B,01,12,test,yanlış sınıf (D07),22.0,,
+B,01,12,test,yanlış sınıf (D07),23.0,,
+B,01,13,test,yanlış sınıf (D07),6.0,,
+B,01,13,test,yanlış sınıf (D07),8.0,,
+B,01,13,test,yanlış sınıf (D07),12.0,,
+B,01,13,test,yanlış sınıf (D07),13.0,,
+B,01,13,test,yanlış sınıf (D07),15.0,,
+B,01,13,test,yanlış sınıf (D07),16.0,,
+B,01,13,test,yanlış sınıf (D07),17.0,,
+B,01,13,test,yanlış sınıf (D07),19.0,,
+B,01,13,test,yanlış sınıf (D07),20.0,,
+B,01,13,test,yanlış sınıf (D07),21.0,,
+B,01,13,test,yanlış sınıf (D07),22.0,,
+B,01,13,test,yanlış sınıf (D07),23.0,,
+B,01,14,test,yanlış sınıf (D07),8.0,,
+B,01,14,test,yanlış sınıf (D07),11.0,,
+B,01,14,test,yanlış sınıf (D07),12.0,,
+B,01,14,test,yanlış sınıf (D07),15.0,,
+B,01,14,test,yanlış sınıf (D07),16.0,,
+B,01,14,test,yanlış sınıf (D07),17.0,,
+B,01,14,test,yanlış sınıf (D07),19.0,,
+B,01,14,test,yanlış sınıf (D07),20.0,,
+B,01,14,test,yanlış sınıf (D07),21.0,,
+B,01,14,test,yanlış sınıf (D07),22.0,,
+B,01,14,test,yanlış sınıf (D07),23.0,,
+B,01,15,test,yanlış sınıf (D07),8.0,,
+B,01,15,test,yanlış sınıf (D07),11.0,,
+B,01,15,test,yanlış sınıf (D07),12.0,,
+B,01,15,test,yanlış sınıf (D07),15.0,,
+B,01,15,test,yanlış sınıf (D07),16.0,,
+B,01,15,test,yanlış sınıf (D07),17.0,,
+B,01,15,test,yanlış sınıf (D07),19.0,,
+B,01,15,test,yanlış sınıf (D07),20.0,,
+B,01,15,test,yanlış sınıf (D07),21.0,,
+B,01,15,test,yanlış sınıf (D07),22.0,,
+B,01,15,test,yanlış sınıf (D07),23.0,,
+B,01,16,test,yanlış sınıf (D07),8.0,,
+B,01,16,test,yanlış sınıf (D07),11.0,,
+B,01,16,test,yanlış sınıf (D07),13.0,,
+B,01,16,test,yanlış sınıf (D07),15.0,,
+B,01,16,test,yanlış sınıf (D07),16.0,,
+B,01,16,test,yanlış sınıf (D07),17.0,,
+B,01,16,test,yanlış sınıf (D07),19.0,,
+B,01,16,test,yanlış sınıf (D07),20.0,,
+B,01,16,test,yanlış sınıf (D07),21.0,,
+B,01,16,test,yanlış sınıf (D07),22.0,,
+B,01,16,test,yanlış sınıf (D07),23.0,,
+B,02,0,test,yanlış sınıf (D07),2.0,,
+B,02,0,test,yanlış sınıf (D07),6.0,,
+B,02,0,test,yanlış sınıf (D07),7.0,,
+B,02,0,test,yanlış sınıf (D07),8.0,,
+B,02,0,test,yanlış sınıf (D07),10.0,,
+B,02,0,test,yanlış sınıf (D07),23.0,,
+B,02,0,test,yanlış sınıf (D07),24.0,,
+B,02,1,test,yanlış sınıf (D07),2.0,,
+B,02,1,test,yanlış sınıf (D07),6.0,,
+B,02,1,test,yanlış sınıf (D07),7.0,,
+B,02,1,test,yanlış sınıf (D07),8.0,,
+B,02,1,test,yanlış sınıf (D07),11.0,,
+B,02,1,test,yanlış sınıf (D07),23.0,,
+B,02,1,test,yanlış sınıf (D07),24.0,,
+B,02,2,test,yanlış sınıf (D07),2.0,,
+B,02,2,test,yanlış sınıf (D07),6.0,,
+B,02,2,test,yanlış sınıf (D07),7.0,,
+B,02,2,test,yanlış sınıf (D07),8.0,,
+B,02,2,test,yanlış sınıf (D07),10.0,,
+B,02,2,test,yanlış sınıf (D07),19.0,,
+B,02,2,test,yanlış sınıf (D07),22.0,,
+B,02,2,test,yanlış sınıf (D07),23.0,,
+B,02,3,test,yanlış sınıf (D07),2.0,,
+B,02,3,test,yanlış sınıf (D07),5.0,,
+B,02,3,test,yanlış sınıf (D07),6.0,,
+B,02,3,test,yanlış sınıf (D07),7.0,,
+B,02,3,test,yanlış sınıf (D07),10.0,,
+B,02,3,test,yanlış sınıf (D07),20.0,,
+B,02,3,test,yanlış sınıf (D07),22.0,,
+B,02,3,test,yanlış sınıf (D07),23.0,,
+B,02,4,test,yanlış sınıf (D07),2.0,,
+B,02,4,test,yanlış sınıf (D07),6.0,,
+B,02,4,test,yanlış sınıf (D07),7.0,,
+B,02,4,test,yanlış sınıf (D07),8.0,,
+B,02,4,test,yanlış sınıf (D07),12.0,,
+B,02,4,test,yanlış sınıf (D07),21.0,,
+B,02,4,test,yanlış sınıf (D07),24.0,,
+B,02,5,test,yanlış sınıf (D07),2.0,,
+B,02,5,test,yanlış sınıf (D07),6.0,,
+B,02,5,test,yanlış sınıf (D07),7.0,,
+B,02,5,test,yanlış sınıf (D07),8.0,,
+B,02,5,test,yanlış sınıf (D07),12.0,,
+B,02,5,test,yanlış sınıf (D07),21.0,,
+B,02,5,test,yanlış sınıf (D07),23.0,,
+B,02,5,test,yanlış sınıf (D07),24.0,,
+B,02,6,test,yanlış sınıf (D07),2.0,,
+B,02,6,test,yanlış sınıf (D07),7.0,,
+B,02,6,test,yanlış sınıf (D07),8.0,,
+B,02,6,test,yanlış sınıf (D07),9.0,,
+B,02,6,test,yanlış sınıf (D07),13.0,,
+B,02,6,test,yanlış sınıf (D07),25.0,,
+B,02,6,test,yanlış sınıf (D07),26.0,,
+B,02,7,test,yanlış sınıf (D07),1.0,,
+B,02,7,test,yanlış sınıf (D07),6.0,,
+B,02,7,test,yanlış sınıf (D07),7.0,,
+B,02,7,test,yanlış sınıf (D07),8.0,,
+B,02,7,test,yanlış sınıf (D07),12.0,,
+B,02,7,test,yanlış sınıf (D07),21.0,,
+B,02,7,test,yanlış sınıf (D07),23.0,,
+B,02,7,test,yanlış sınıf (D07),24.0,,
+B,02,8,test,yanlış sınıf (D07),1.0,,
+B,02,8,test,yanlış sınıf (D07),5.0,,
+B,02,8,test,yanlış sınıf (D07),6.0,,
+B,02,8,test,yanlış sınıf (D07),7.0,,
+B,02,8,test,yanlış sınıf (D07),11.0,,
+B,02,8,test,yanlış sınıf (D07),19.0,,
+B,02,8,test,yanlış sınıf (D07),22.0,,
+B,02,8,test,yanlış sınıf (D07),23.0,,
+B,02,9,test,yanlış sınıf (D07),1.0,,
+B,02,9,test,yanlış sınıf (D07),5.0,,
+B,02,9,test,yanlış sınıf (D07),6.0,,
+B,02,9,test,yanlış sınıf (D07),7.0,,
+B,02,9,test,yanlış sınıf (D07),11.0,,
+B,02,9,test,yanlış sınıf (D07),20.0,,
+B,02,9,test,yanlış sınıf (D07),22.0,,
+B,02,9,test,yanlış sınıf (D07),23.0,,
+B,02,10,test,yanlış sınıf (D07),2.0,,
+B,02,10,test,yanlış sınıf (D07),7.0,,
+B,02,10,test,yanlış sınıf (D07),8.0,,
+B,02,10,test,yanlış sınıf (D07),9.0,,
+B,02,10,test,yanlış sınıf (D07),13.0,,
+B,02,10,test,yanlış sınıf (D07),22.0,,
+B,02,10,test,yanlış sınıf (D07),24.0,,
+B,02,10,test,yanlış sınıf (D07),25.0,,
+B,02,11,test,yanlış sınıf (D07),3.0,,
+B,02,11,test,yanlış sınıf (D07),6.0,,
+B,02,11,test,yanlış sınıf (D07),7.0,,
+B,02,11,test,yanlış sınıf (D07),8.0,,
+B,02,11,test,yanlış sınıf (D07),12.0,,
+B,02,11,test,yanlış sınıf (D07),20.0,,
+B,02,11,test,yanlış sınıf (D07),22.0,,
+B,02,11,test,yanlış sınıf (D07),23.0,,
+B,02,12,test,yanlış sınıf (D07),2.0,,
+B,02,12,test,yanlış sınıf (D07),6.0,,
+B,02,12,test,yanlış sınıf (D07),7.0,,
+B,02,12,test,yanlış sınıf (D07),8.0,,
+B,02,12,test,yanlış sınıf (D07),11.0,,
+B,02,12,test,yanlış sınıf (D07),20.0,,
+B,02,12,test,yanlış sınıf (D07),22.0,,
+B,02,12,test,yanlış sınıf (D07),23.0,,
+B,02,13,test,yanlış sınıf (D07),2.0,,
+B,02,13,test,yanlış sınıf (D07),7.0,,
+B,02,13,test,yanlış sınıf (D07),8.0,,
+B,02,13,test,yanlış sınıf (D07),9.0,,
+B,02,13,test,yanlış sınıf (D07),12.0,,
+B,02,13,test,yanlış sınıf (D07),23.0,,
+B,02,13,test,yanlış sınıf (D07),24.0,,
+B,02,14,test,yanlış sınıf (D07),1.0,,
+B,02,14,test,yanlış sınıf (D07),5.0,,
+B,02,14,test,yanlış sınıf (D07),6.0,,
+B,02,14,test,yanlış sınıf (D07),7.0,,
+B,02,14,test,yanlış sınıf (D07),11.0,,
+B,02,14,test,yanlış sınıf (D07),19.0,,
+B,02,14,test,yanlış sınıf (D07),21.0,,
+B,02,14,test,yanlış sınıf (D07),22.0,,
+B,02,15,test,yanlış sınıf (D07),1.0,,
+B,02,15,test,yanlış sınıf (D07),4.0,,
+B,02,15,test,yanlış sınıf (D07),5.0,,
+B,02,15,test,yanlış sınıf (D07),6.0,,
+B,02,15,test,yanlış sınıf (D07),10.0,,
+B,02,15,test,yanlış sınıf (D07),20.0,,
+B,02,15,test,yanlış sınıf (D07),21.0,,
+B,02,16,test,yanlış sınıf (D07),1.0,,
+B,02,16,test,yanlış sınıf (D07),5.0,,
+B,02,16,test,yanlış sınıf (D07),6.0,,
+B,02,16,test,yanlış sınıf (D07),7.0,,
+B,02,16,test,yanlış sınıf (D07),11.0,,
+B,02,16,test,yanlış sınıf (D07),22.0,,
+B,02,16,test,yanlış sınıf (D07),23.0,,
+A,01,0,test,yanlış sınıf (D15),15.0,,
+A,01,0,test,yanlış sınıf (D15),16.0,,
+A,01,0,test,yanlış sınıf (D15),17.0,,
+A,01,0,test,yanlış sınıf (D15),19.0,,
+A,01,0,test,yanlış sınıf (D15),20.0,,
+A,01,0,test,yanlış sınıf (D15),21.0,,
+A,01,0,test,yanlış sınıf (D15),22.0,,
+A,01,1,test,yanlış sınıf (D15),7.0,,
+A,01,1,test,yanlış sınıf (D15),16.0,,
+A,01,1,test,yanlış sınıf (D15),17.0,,
+A,01,1,test,yanlış sınıf (D15),18.0,,
+A,01,1,test,yanlış sınıf (D15),20.0,,
+A,01,1,test,yanlış sınıf (D15),21.0,,
+A,01,1,test,yanlış sınıf (D15),22.0,,
+A,01,1,test,yanlış sınıf (D15),23.0,,
+A,01,1,test,yanlış sınıf (D15),24.0,,
+A,01,2,test,yanlış sınıf (D15),7.0,,
+A,01,2,test,yanlış sınıf (D15),16.0,,
+A,01,2,test,yanlış sınıf (D15),17.0,,
+A,01,2,test,yanlış sınıf (D15),18.0,,
+A,01,2,test,yanlış sınıf (D15),20.0,,
+A,01,2,test,yanlış sınıf (D15),21.0,,
+A,01,2,test,yanlış sınıf (D15),22.0,,
+A,01,2,test,yanlış sınıf (D15),23.0,,
+A,01,2,test,yanlış sınıf (D15),24.0,,
+A,01,3,test,yanlış sınıf (D15),3.0,,
+A,01,3,test,yanlış sınıf (D15),8.0,,
+A,01,3,test,yanlış sınıf (D15),15.0,,
+A,01,3,test,yanlış sınıf (D15),17.0,,
+A,01,3,test,yanlış sınıf (D15),18.0,,
+A,01,3,test,yanlış sınıf (D15),19.0,,
+A,01,3,test,yanlış sınıf (D15),21.0,,
+A,01,3,test,yanlış sınıf (D15),22.0,,
+A,01,3,test,yanlış sınıf (D15),23.0,,
+A,01,3,test,yanlış sınıf (D15),24.0,,
+A,01,3,test,yanlış sınıf (D15),25.0,,
+A,01,4,test,yanlış sınıf (D15),15.0,,
+A,01,4,test,yanlış sınıf (D15),16.0,,
+A,01,4,test,yanlış sınıf (D15),17.0,,
+A,01,4,test,yanlış sınıf (D15),19.0,,
+A,01,4,test,yanlış sınıf (D15),20.0,,
+A,01,4,test,yanlış sınıf (D15),21.0,,
+A,01,4,test,yanlış sınıf (D15),22.0,,
+A,01,5,test,yanlış sınıf (D15),15.0,,
+A,01,5,test,yanlış sınıf (D15),16.0,,
+A,01,5,test,yanlış sınıf (D15),17.0,,
+A,01,5,test,yanlış sınıf (D15),18.0,,
+A,01,5,test,yanlış sınıf (D15),20.0,,
+A,01,5,test,yanlış sınıf (D15),21.0,,
+A,01,5,test,yanlış sınıf (D15),22.0,,
+A,01,5,test,yanlış sınıf (D15),23.0,,
+A,01,6,test,yanlış sınıf (D15),15.0,,
+A,01,6,test,yanlış sınıf (D15),16.0,,
+A,01,6,test,yanlış sınıf (D15),17.0,,
+A,01,6,test,yanlış sınıf (D15),18.0,,
+A,01,6,test,yanlış sınıf (D15),20.0,,
+A,01,6,test,yanlış sınıf (D15),21.0,,
+A,01,6,test,yanlış sınıf (D15),22.0,,
+A,01,6,test,yanlış sınıf (D15),23.0,,
+A,01,6,test,yanlış sınıf (D15),24.0,,
+A,01,7,test,yanlış sınıf (D15),3.0,,
+A,01,7,test,yanlış sınıf (D15),8.0,,
+A,01,7,test,yanlış sınıf (D15),17.0,,
+A,01,7,test,yanlış sınıf (D15),18.0,,
+A,01,7,test,yanlış sınıf (D15),19.0,,
+A,01,7,test,yanlış sınıf (D15),20.0,,
+A,01,7,test,yanlış sınıf (D15),22.0,,
+A,01,7,test,yanlış sınıf (D15),23.0,,
+A,01,7,test,yanlış sınıf (D15),24.0,,
+A,01,8,test,yanlış sınıf (D15),7.0,,
+A,01,8,test,yanlış sınıf (D15),16.0,,
+A,01,8,test,yanlış sınıf (D15),17.0,,
+A,01,8,test,yanlış sınıf (D15),18.0,,
+A,01,8,test,yanlış sınıf (D15),20.0,,
+A,01,8,test,yanlış sınıf (D15),21.0,,
+A,01,8,test,yanlış sınıf (D15),22.0,,
+A,01,8,test,yanlış sınıf (D15),23.0,,
+A,01,8,test,yanlış sınıf (D15),24.0,,
+A,01,9,test,yanlış sınıf (D15),7.0,,
+A,01,9,test,yanlış sınıf (D15),9.0,,
+A,01,9,test,yanlış sınıf (D15),16.0,,
+A,01,9,test,yanlış sınıf (D15),17.0,,
+A,01,9,test,yanlış sınıf (D15),18.0,,
+A,01,9,test,yanlış sınıf (D15),20.0,,
+A,01,9,test,yanlış sınıf (D15),21.0,,
+A,01,9,test,yanlış sınıf (D15),22.0,,
+A,01,9,test,yanlış sınıf (D15),23.0,,
+A,01,9,test,yanlış sınıf (D15),24.0,,
+A,01,10,test,yanlış sınıf (D15),8.0,,
+A,01,10,test,yanlış sınıf (D15),15.0,,
+A,01,10,test,yanlış sınıf (D15),16.0,,
+A,01,10,test,yanlış sınıf (D15),17.0,,
+A,01,10,test,yanlış sınıf (D15),18.0,,
+A,01,10,test,yanlış sınıf (D15),20.0,,
+A,01,10,test,yanlış sınıf (D15),21.0,,
+A,01,10,test,yanlış sınıf (D15),22.0,,
+A,01,10,test,yanlış sınıf (D15),23.0,,
+A,01,11,test,yanlış sınıf (D15),8.0,,
+A,01,11,test,yanlış sınıf (D15),15.0,,
+A,01,11,test,yanlış sınıf (D15),16.0,,
+A,01,11,test,yanlış sınıf (D15),17.0,,
+A,01,11,test,yanlış sınıf (D15),18.0,,
+A,01,11,test,yanlış sınıf (D15),20.0,,
+A,01,11,test,yanlış sınıf (D15),21.0,,
+A,01,11,test,yanlış sınıf (D15),22.0,,
+A,01,12,test,yanlış sınıf (D15),8.0,,
+A,01,12,test,yanlış sınıf (D15),15.0,,
+A,01,12,test,yanlış sınıf (D15),16.0,,
+A,01,12,test,yanlış sınıf (D15),17.0,,
+A,01,12,test,yanlış sınıf (D15),18.0,,
+A,01,12,test,yanlış sınıf (D15),20.0,,
+A,01,12,test,yanlış sınıf (D15),21.0,,
+A,01,12,test,yanlış sınıf (D15),22.0,,
+A,01,12,test,yanlış sınıf (D15),23.0,,
+A,01,13,test,yanlış sınıf (D15),8.0,,
+A,01,13,test,yanlış sınıf (D15),15.0,,
+A,01,13,test,yanlış sınıf (D15),16.0,,
+A,01,13,test,yanlış sınıf (D15),17.0,,
+A,01,13,test,yanlış sınıf (D15),19.0,,
+A,01,13,test,yanlış sınıf (D15),20.0,,
+A,01,13,test,yanlış sınıf (D15),21.0,,
+A,01,13,test,yanlış sınıf (D15),22.0,,
+A,01,13,test,yanlış sınıf (D15),23.0,,
+A,01,13,test,yanlış sınıf (D15),24.0,,
+A,01,14,test,yanlış sınıf (D15),9.0,,
+A,01,14,test,yanlış sınıf (D15),15.0,,
+A,01,14,test,yanlış sınıf (D15),16.0,,
+A,01,14,test,yanlış sınıf (D15),17.0,,
+A,01,14,test,yanlış sınıf (D15),19.0,,
+A,01,14,test,yanlış sınıf (D15),20.0,,
+A,01,14,test,yanlış sınıf (D15),21.0,,
+A,01,14,test,yanlış sınıf (D15),22.0,,
+A,01,14,test,yanlış sınıf (D15),23.0,,
+A,01,15,test,yanlış sınıf (D15),8.0,,
+A,01,15,test,yanlış sınıf (D15),15.0,,
+A,01,15,test,yanlış sınıf (D15),16.0,,
+A,01,15,test,yanlış sınıf (D15),17.0,,
+A,01,15,test,yanlış sınıf (D15),19.0,,
+A,01,15,test,yanlış sınıf (D15),20.0,,
+A,01,15,test,yanlış sınıf (D15),21.0,,
+A,01,15,test,yanlış sınıf (D15),22.0,,
+A,01,16,test,yanlış sınıf (D15),8.0,,
+A,01,16,test,yanlış sınıf (D15),15.0,,
+A,01,16,test,yanlış sınıf (D15),16.0,,
+A,01,16,test,yanlış sınıf (D15),17.0,,
+A,01,16,test,yanlış sınıf (D15),19.0,,
+A,01,16,test,yanlış sınıf (D15),20.0,,
+A,01,16,test,yanlış sınıf (D15),21.0,,
+A,01,16,test,yanlış sınıf (D15),22.0,,
+A,01,16,test,yanlış sınıf (D15),24.0,,
+A,02,0,test,yanlış sınıf (D15),1.0,,
+A,02,0,test,yanlış sınıf (D15),5.0,,
+A,02,0,test,yanlış sınıf (D15),6.0,,
+A,02,0,test,yanlış sınıf (D15),7.0,,
+A,02,0,test,yanlış sınıf (D15),8.0,,
+A,02,0,test,yanlış sınıf (D15),11.0,,
+A,02,0,test,yanlış sınıf (D15),13.0,,
+A,02,0,test,yanlış sınıf (D15),15.0,,
+A,02,0,test,yanlış sınıf (D15),17.0,,
+A,02,0,test,yanlış sınıf (D15),18.0,,
+A,02,0,test,yanlış sınıf (D15),20.0,,
+A,02,0,test,yanlış sınıf (D15),21.0,,
+A,02,0,test,yanlış sınıf (D15),22.0,,
+A,02,1,test,yanlış sınıf (D15),3.0,,
+A,02,1,test,yanlış sınıf (D15),8.0,,
+A,02,1,test,yanlış sınıf (D15),9.0,,
+A,02,1,test,yanlış sınıf (D15),10.0,,
+A,02,1,test,yanlış sınıf (D15),12.0,,
+A,02,1,test,yanlış sınıf (D15),14.0,,
+A,02,1,test,yanlış sınıf (D15),16.0,,
+A,02,1,test,yanlış sınıf (D15),18.0,,
+A,02,1,test,yanlış sınıf (D15),20.0,,
+A,02,1,test,yanlış sınıf (D15),21.0,,
+A,02,1,test,yanlış sınıf (D15),24.0,,
+A,02,1,test,yanlış sınıf (D15),25.0,,
+A,02,2,test,yanlış sınıf (D15),3.0,,
+A,02,2,test,yanlış sınıf (D15),7.0,,
+A,02,2,test,yanlış sınıf (D15),8.0,,
+A,02,2,test,yanlış sınıf (D15),9.0,,
+A,02,2,test,yanlış sınıf (D15),11.0,,
+A,02,2,test,yanlış sınıf (D15),13.0,,
+A,02,2,test,yanlış sınıf (D15),15.0,,
+A,02,2,test,yanlış sınıf (D15),17.0,,
+A,02,2,test,yanlış sınıf (D15),19.0,,
+A,02,2,test,yanlış sınıf (D15),21.0,,
+A,02,2,test,yanlış sınıf (D15),23.0,,
+A,02,2,test,yanlış sınıf (D15),24.0,,
+A,02,3,test,yanlış sınıf (D15),4.0,,
+A,02,3,test,yanlış sınıf (D15),7.0,,
+A,02,3,test,yanlış sınıf (D15),8.0,,
+A,02,3,test,yanlış sınıf (D15),9.0,,
+A,02,3,test,yanlış sınıf (D15),11.0,,
+A,02,3,test,yanlış sınıf (D15),14.0,,
+A,02,3,test,yanlış sınıf (D15),15.0,,
+A,02,3,test,yanlış sınıf (D15),17.0,,
+A,02,3,test,yanlış sınıf (D15),18.0,,
+A,02,3,test,yanlış sınıf (D15),21.0,,
+A,02,3,test,yanlış sınıf (D15),23.0,,
+A,02,3,test,yanlış sınıf (D15),24.0,,
+A,02,4,test,yanlış sınıf (D15),5.0,,
+A,02,4,test,yanlış sınıf (D15),9.0,,
+A,02,4,test,yanlış sınıf (D15),10.0,,
+A,02,4,test,yanlış sınıf (D15),11.0,,
+A,02,4,test,yanlış sınıf (D15),14.0,,
+A,02,4,test,yanlış sınıf (D15),15.0,,
+A,02,4,test,yanlış sınıf (D15),16.0,,
+A,02,4,test,yanlış sınıf (D15),17.0,,
+A,02,4,test,yanlış sınıf (D15),19.0,,
+A,02,4,test,yanlış sınıf (D15),20.0,,
+A,02,4,test,yanlış sınıf (D15),23.0,,
+A,02,4,test,yanlış sınıf (D15),25.0,,
+A,02,4,test,yanlış sınıf (D15),26.0,,
+A,02,5,test,yanlış sınıf (D15),3.0,,
+A,02,5,test,yanlış sınıf (D15),8.0,,
+A,02,5,test,yanlış sınıf (D15),9.0,,
+A,02,5,test,yanlış sınıf (D15),10.0,,
+A,02,5,test,yanlış sınıf (D15),13.0,,
+A,02,5,test,yanlış sınıf (D15),14.0,,
+A,02,5,test,yanlış sınıf (D15),16.0,,
+A,02,5,test,yanlış sınıf (D15),18.0,,
+A,02,5,test,yanlış sınıf (D15),20.0,,
+A,02,5,test,yanlış sınıf (D15),23.0,,
+A,02,5,test,yanlış sınıf (D15),25.0,,
+A,02,5,test,yanlış sınıf (D15),26.0,,
+A,02,6,test,yanlış sınıf (D15),3.0,,
+A,02,6,test,yanlış sınıf (D15),8.0,,
+A,02,6,test,yanlış sınıf (D15),9.0,,
+A,02,6,test,yanlış sınıf (D15),10.0,,
+A,02,6,test,yanlış sınıf (D15),12.0,,
+A,02,6,test,yanlış sınıf (D15),14.0,,
+A,02,6,test,yanlış sınıf (D15),16.0,,
+A,02,6,test,yanlış sınıf (D15),18.0,,
+A,02,6,test,yanlış sınıf (D15),20.0,,
+A,02,6,test,yanlış sınıf (D15),23.0,,
+A,02,6,test,yanlış sınıf (D15),25.0,,
+A,02,6,test,yanlış sınıf (D15),26.0,,
+A,02,7,test,yanlış sınıf (D15),2.0,,
+A,02,7,test,yanlış sınıf (D15),7.0,,
+A,02,7,test,yanlış sınıf (D15),8.0,,
+A,02,7,test,yanlış sınıf (D15),9.0,,
+A,02,7,test,yanlış sınıf (D15),12.0,,
+A,02,7,test,yanlış sınıf (D15),13.0,,
+A,02,7,test,yanlış sınıf (D15),14.0,,
+A,02,7,test,yanlış sınıf (D15),15.0,,
+A,02,7,test,yanlış sınıf (D15),17.0,,
+A,02,7,test,yanlış sınıf (D15),18.0,,
+A,02,7,test,yanlış sınıf (D15),21.0,,
+A,02,7,test,yanlış sınıf (D15),23.0,,
+A,02,7,test,yanlış sınıf (D15),24.0,,
+A,02,8,test,yanlış sınıf (D15),2.0,,
+A,02,8,test,yanlış sınıf (D15),5.0,,
+A,02,8,test,yanlış sınıf (D15),6.0,,
+A,02,8,test,yanlış sınıf (D15),7.0,,
+A,02,8,test,yanlış sınıf (D15),10.0,,
+A,02,8,test,yanlış sınıf (D15),11.0,,
+A,02,8,test,yanlış sınıf (D15),12.0,,
+A,02,8,test,yanlış sınıf (D15),13.0,,
+A,02,8,test,yanlış sınıf (D15),15.0,,
+A,02,8,test,yanlış sınıf (D15),16.0,,
+A,02,8,test,yanlış sınıf (D15),18.0,,
+A,02,8,test,yanlış sınıf (D15),20.0,,
+A,02,8,test,yanlış sınıf (D15),21.0,,
+A,02,8,test,yanlış sınıf (D15),22.0,,
+A,02,9,test,yanlış sınıf (D15),3.0,,
+A,02,9,test,yanlış sınıf (D15),6.0,,
+A,02,9,test,yanlış sınıf (D15),7.0,,
+A,02,9,test,yanlış sınıf (D15),8.0,,
+A,02,9,test,yanlış sınıf (D15),11.0,,
+A,02,9,test,yanlış sınıf (D15),12.0,,
+A,02,9,test,yanlış sınıf (D15),14.0,,
+A,02,9,test,yanlış sınıf (D15),16.0,,
+A,02,9,test,yanlış sınıf (D15),17.0,,
+A,02,9,test,yanlış sınıf (D15),20.0,,
+A,02,9,test,yanlış sınıf (D15),21.0,,
+A,02,9,test,yanlış sınıf (D15),22.0,,
+A,02,9,test,yanlış sınıf (D15),23.0,,
+A,02,10,test,yanlış sınıf (D15),3.0,,
+A,02,10,test,yanlış sınıf (D15),7.0,,
+A,02,10,test,yanlış sınıf (D15),8.0,,
+A,02,10,test,yanlış sınıf (D15),9.0,,
+A,02,10,test,yanlış sınıf (D15),12.0,,
+A,02,10,test,yanlış sınıf (D15),13.0,,
+A,02,10,test,yanlış sınıf (D15),14.0,,
+A,02,10,test,yanlış sınıf (D15),15.0,,
+A,02,10,test,yanlış sınıf (D15),16.0,,
+A,02,10,test,yanlış sınıf (D15),17.0,,
+A,02,10,test,yanlış sınıf (D15),20.0,,
+A,02,10,test,yanlış sınıf (D15),22.0,,
+A,02,10,test,yanlış sınıf (D15),23.0,,
+A,02,11,test,yanlış sınıf (D15),4.0,,
+A,02,11,test,yanlış sınıf (D15),8.0,,
+A,02,11,test,yanlış sınıf (D15),9.0,,
+A,02,11,test,yanlış sınıf (D15),10.0,,
+A,02,11,test,yanlış sınıf (D15),13.0,,
+A,02,11,test,yanlış sınıf (D15),14.0,,
+A,02,11,test,yanlış sınıf (D15),15.0,,
+A,02,11,test,yanlış sınıf (D15),16.0,,
+A,02,11,test,yanlış sınıf (D15),17.0,,
+A,02,11,test,yanlış sınıf (D15),18.0,,
+A,02,11,test,yanlış sınıf (D15),21.0,,
+A,02,11,test,yanlış sınıf (D15),23.0,,
+A,02,11,test,yanlış sınıf (D15),24.0,,
+A,02,12,test,yanlış sınıf (D15),6.0,,
+A,02,12,test,yanlış sınıf (D15),10.0,,
+A,02,12,test,yanlış sınıf (D15),11.0,,
+A,02,12,test,yanlış sınıf (D15),12.0,,
+A,02,12,test,yanlış sınıf (D15),14.0,,
+A,02,12,test,yanlış sınıf (D15),16.0,,
+A,02,12,test,yanlış sınıf (D15),17.0,,
+A,02,12,test,yanlış sınıf (D15),18.0,,
+A,02,12,test,yanlış sınıf (D15),19.0,,
+A,02,12,test,yanlış sınıf (D15),20.0,,
+A,02,12,test,yanlış sınıf (D15),23.0,,
+A,02,12,test,yanlış sınıf (D15),24.0,,
+A,02,12,test,yanlış sınıf (D15),25.0,,
+A,02,12,test,yanlış sınıf (D15),26.0,,
+A,02,13,test,yanlış sınıf (D15),2.0,,
+A,02,13,test,yanlış sınıf (D15),7.0,,
+A,02,13,test,yanlış sınıf (D15),8.0,,
+A,02,13,test,yanlış sınıf (D15),9.0,,
+A,02,13,test,yanlış sınıf (D15),11.0,,
+A,02,13,test,yanlış sınıf (D15),13.0,,
+A,02,13,test,yanlış sınıf (D15),15.0,,
+A,02,13,test,yanlış sınıf (D15),16.0,,
+A,02,13,test,yanlış sınıf (D15),17.0,,
+A,02,13,test,yanlış sınıf (D15),20.0,,
+A,02,13,test,yanlış sınıf (D15),22.0,,
+A,02,13,test,yanlış sınıf (D15),23.0,,
+A,02,14,test,yanlış sınıf (D15),3.0,,
+A,02,14,test,yanlış sınıf (D15),7.0,,
+A,02,14,test,yanlış sınıf (D15),8.0,,
+A,02,14,test,yanlış sınıf (D15),9.0,,
+A,02,14,test,yanlış sınıf (D15),12.0,,
+A,02,14,test,yanlış sınıf (D15),13.0,,
+A,02,14,test,yanlış sınıf (D15),14.0,,
+A,02,14,test,yanlış sınıf (D15),15.0,,
+A,02,14,test,yanlış sınıf (D15),16.0,,
+A,02,14,test,yanlış sınıf (D15),17.0,,
+A,02,14,test,yanlış sınıf (D15),20.0,,
+A,02,14,test,yanlış sınıf (D15),22.0,,
+A,02,14,test,yanlış sınıf (D15),23.0,,
+A,02,15,test,yanlış sınıf (D15),3.0,,
+A,02,15,test,yanlış sınıf (D15),7.0,,
+A,02,15,test,yanlış sınıf (D15),8.0,,
+A,02,15,test,yanlış sınıf (D15),9.0,,
+A,02,15,test,yanlış sınıf (D15),11.0,,
+A,02,15,test,yanlış sınıf (D15),13.0,,
+A,02,15,test,yanlış sınıf (D15),15.0,,
+A,02,15,test,yanlış sınıf (D15),16.0,,
+A,02,15,test,yanlış sınıf (D15),18.0,,
+A,02,15,test,yanlış sınıf (D15),20.0,,
+A,02,15,test,yanlış sınıf (D15),22.0,,
+A,02,15,test,yanlış sınıf (D15),23.0,,
+A,02,15,test,yanlış sınıf (D15),24.0,,
+A,02,16,test,yanlış sınıf (D15),5.0,,
+A,02,16,test,yanlış sınıf (D15),8.0,,
+A,02,16,test,yanlış sınıf (D15),9.0,,
+A,02,16,test,yanlış sınıf (D15),10.0,,
+A,02,16,test,yanlış sınıf (D15),13.0,,
+A,02,16,test,yanlış sınıf (D15),14.0,,
+A,02,16,test,yanlış sınıf (D15),15.0,,
+A,02,16,test,yanlış sınıf (D15),16.0,,
+A,02,16,test,yanlış sınıf (D15),17.0,,
+A,02,16,test,yanlış sınıf (D15),18.0,,
+A,02,16,test,yanlış sınıf (D15),22.0,,
+A,02,16,test,yanlış sınıf (D15),24.0,,
+A,02,16,test,yanlış sınıf (D15),25.0,,
+B,01,0,test,yanlış sınıf (D15),15.0,,
+B,01,0,test,yanlış sınıf (D15),16.0,,
+B,01,0,test,yanlış sınıf (D15),17.0,,
+B,01,0,test,yanlış sınıf (D15),19.0,,
+B,01,0,test,yanlış sınıf (D15),20.0,,
+B,01,0,test,yanlış sınıf (D15),21.0,,
+B,01,0,test,yanlış sınıf (D15),22.0,,
+B,01,1,test,yanlış sınıf (D15),15.0,,
+B,01,1,test,yanlış sınıf (D15),16.0,,
+B,01,1,test,yanlış sınıf (D15),17.0,,
+B,01,1,test,yanlış sınıf (D15),19.0,,
+B,01,1,test,yanlış sınıf (D15),20.0,,
+B,01,1,test,yanlış sınıf (D15),21.0,,
+B,01,1,test,yanlış sınıf (D15),22.0,,
+B,01,2,test,yanlış sınıf (D15),13.0,,
+B,01,2,test,yanlış sınıf (D15),15.0,,
+B,01,2,test,yanlış sınıf (D15),16.0,,
+B,01,2,test,yanlış sınıf (D15),17.0,,
+B,01,2,test,yanlış sınıf (D15),19.0,,
+B,01,2,test,yanlış sınıf (D15),20.0,,
+B,01,2,test,yanlış sınıf (D15),21.0,,
+B,01,2,test,yanlış sınıf (D15),22.0,,
+B,01,3,test,yanlış sınıf (D15),13.0,,
+B,01,3,test,yanlış sınıf (D15),15.0,,
+B,01,3,test,yanlış sınıf (D15),16.0,,
+B,01,3,test,yanlış sınıf (D15),17.0,,
+B,01,3,test,yanlış sınıf (D15),19.0,,
+B,01,3,test,yanlış sınıf (D15),20.0,,
+B,01,3,test,yanlış sınıf (D15),21.0,,
+B,01,3,test,yanlış sınıf (D15),22.0,,
+B,01,4,test,yanlış sınıf (D15),12.0,,
+B,01,4,test,yanlış sınıf (D15),13.0,,
+B,01,4,test,yanlış sınıf (D15),15.0,,
+B,01,4,test,yanlış sınıf (D15),16.0,,
+B,01,4,test,yanlış sınıf (D15),17.0,,
+B,01,4,test,yanlış sınıf (D15),19.0,,
+B,01,4,test,yanlış sınıf (D15),20.0,,
+B,01,4,test,yanlış sınıf (D15),21.0,,
+B,01,4,test,yanlış sınıf (D15),22.0,,
+B,01,5,test,yanlış sınıf (D15),12.0,,
+B,01,5,test,yanlış sınıf (D15),15.0,,
+B,01,5,test,yanlış sınıf (D15),16.0,,
+B,01,5,test,yanlış sınıf (D15),17.0,,
+B,01,5,test,yanlış sınıf (D15),19.0,,
+B,01,5,test,yanlış sınıf (D15),20.0,,
+B,01,5,test,yanlış sınıf (D15),21.0,,
+B,01,5,test,yanlış sınıf (D15),22.0,,
+B,01,6,test,yanlış sınıf (D15),12.0,,
+B,01,6,test,yanlış sınıf (D15),15.0,,
+B,01,6,test,yanlış sınıf (D15),16.0,,
+B,01,6,test,yanlış sınıf (D15),17.0,,
+B,01,6,test,yanlış sınıf (D15),19.0,,
+B,01,6,test,yanlış sınıf (D15),20.0,,
+B,01,6,test,yanlış sınıf (D15),21.0,,
+B,01,6,test,yanlış sınıf (D15),22.0,,
+B,01,7,test,yanlış sınıf (D15),12.0,,
+B,01,7,test,yanlış sınıf (D15),15.0,,
+B,01,7,test,yanlış sınıf (D15),16.0,,
+B,01,7,test,yanlış sınıf (D15),17.0,,
+B,01,7,test,yanlış sınıf (D15),19.0,,
+B,01,7,test,yanlış sınıf (D15),20.0,,
+B,01,7,test,yanlış sınıf (D15),21.0,,
+B,01,7,test,yanlış sınıf (D15),22.0,,
+B,01,8,test,yanlış sınıf (D15),8.0,,
+B,01,8,test,yanlış sınıf (D15),12.0,,
+B,01,8,test,yanlış sınıf (D15),15.0,,
+B,01,8,test,yanlış sınıf (D15),16.0,,
+B,01,8,test,yanlış sınıf (D15),17.0,,
+B,01,8,test,yanlış sınıf (D15),19.0,,
+B,01,8,test,yanlış sınıf (D15),20.0,,
+B,01,8,test,yanlış sınıf (D15),21.0,,
+B,01,8,test,yanlış sınıf (D15),22.0,,
+B,01,9,test,yanlış sınıf (D15),8.0,,
+B,01,9,test,yanlış sınıf (D15),11.0,,
+B,01,9,test,yanlış sınıf (D15),15.0,,
+B,01,9,test,yanlış sınıf (D15),16.0,,
+B,01,9,test,yanlış sınıf (D15),17.0,,
+B,01,9,test,yanlış sınıf (D15),19.0,,
+B,01,9,test,yanlış sınıf (D15),20.0,,
+B,01,9,test,yanlış sınıf (D15),21.0,,
+B,01,9,test,yanlış sınıf (D15),22.0,,
+B,01,10,test,yanlış sınıf (D15),8.0,,
+B,01,10,test,yanlış sınıf (D15),11.0,,
+B,01,10,test,yanlış sınıf (D15),15.0,,
+B,01,10,test,yanlış sınıf (D15),16.0,,
+B,01,10,test,yanlış sınıf (D15),17.0,,
+B,01,10,test,yanlış sınıf (D15),19.0,,
+B,01,10,test,yanlış sınıf (D15),20.0,,
+B,01,10,test,yanlış sınıf (D15),21.0,,
+B,01,10,test,yanlış sınıf (D15),22.0,,
+B,01,11,test,yanlış sınıf (D15),8.0,,
+B,01,11,test,yanlış sınıf (D15),11.0,,
+B,01,11,test,yanlış sınıf (D15),15.0,,
+B,01,11,test,yanlış sınıf (D15),16.0,,
+B,01,11,test,yanlış sınıf (D15),17.0,,
+B,01,11,test,yanlış sınıf (D15),19.0,,
+B,01,11,test,yanlış sınıf (D15),20.0,,
+B,01,11,test,yanlış sınıf (D15),21.0,,
+B,01,11,test,yanlış sınıf (D15),22.0,,
+B,01,12,test,yanlış sınıf (D15),8.0,,
+B,01,12,test,yanlış sınıf (D15),15.0,,
+B,01,12,test,yanlış sınıf (D15),16.0,,
+B,01,12,test,yanlış sınıf (D15),17.0,,
+B,01,12,test,yanlış sınıf (D15),19.0,,
+B,01,12,test,yanlış sınıf (D15),20.0,,
+B,01,12,test,yanlış sınıf (D15),21.0,,
+B,01,12,test,yanlış sınıf (D15),22.0,,
+B,01,13,test,yanlış sınıf (D15),8.0,,
+B,01,13,test,yanlış sınıf (D15),15.0,,
+B,01,13,test,yanlış sınıf (D15),16.0,,
+B,01,13,test,yanlış sınıf (D15),17.0,,
+B,01,13,test,yanlış sınıf (D15),19.0,,
+B,01,13,test,yanlış sınıf (D15),20.0,,
+B,01,13,test,yanlış sınıf (D15),21.0,,
+B,01,13,test,yanlış sınıf (D15),22.0,,
+B,01,14,test,yanlış sınıf (D15),8.0,,
+B,01,14,test,yanlış sınıf (D15),11.0,,
+B,01,14,test,yanlış sınıf (D15),15.0,,
+B,01,14,test,yanlış sınıf (D15),16.0,,
+B,01,14,test,yanlış sınıf (D15),17.0,,
+B,01,14,test,yanlış sınıf (D15),19.0,,
+B,01,14,test,yanlış sınıf (D15),20.0,,
+B,01,14,test,yanlış sınıf (D15),21.0,,
+B,01,14,test,yanlış sınıf (D15),22.0,,
+B,01,15,test,yanlış sınıf (D15),8.0,,
+B,01,15,test,yanlış sınıf (D15),12.0,,
+B,01,15,test,yanlış sınıf (D15),15.0,,
+B,01,15,test,yanlış sınıf (D15),16.0,,
+B,01,15,test,yanlış sınıf (D15),17.0,,
+B,01,15,test,yanlış sınıf (D15),19.0,,
+B,01,15,test,yanlış sınıf (D15),20.0,,
+B,01,15,test,yanlış sınıf (D15),21.0,,
+B,01,15,test,yanlış sınıf (D15),22.0,,
+B,01,16,test,yanlış sınıf (D15),8.0,,
+B,01,16,test,yanlış sınıf (D15),15.0,,
+B,01,16,test,yanlış sınıf (D15),16.0,,
+B,01,16,test,yanlış sınıf (D15),17.0,,
+B,01,16,test,yanlış sınıf (D15),19.0,,
+B,01,16,test,yanlış sınıf (D15),20.0,,
+B,01,16,test,yanlış sınıf (D15),21.0,,
+B,01,16,test,yanlış sınıf (D15),22.0,,
+B,02,0,test,yanlış sınıf (D15),6.0,,
+B,02,0,test,yanlış sınıf (D15),7.0,,
+B,02,0,test,yanlış sınıf (D15),8.0,,
+B,02,0,test,yanlış sınıf (D15),10.0,,
+B,02,0,test,yanlış sınıf (D15),13.0,,
+B,02,0,test,yanlış sınıf (D15),15.0,,
+B,02,0,test,yanlış sınıf (D15),17.0,,
+B,02,0,test,yanlış sınıf (D15),19.0,,
+B,02,0,test,yanlış sınıf (D15),20.0,,
+B,02,0,test,yanlış sınıf (D15),23.0,,
+B,02,0,test,yanlış sınıf (D15),24.0,,
+B,02,1,test,yanlış sınıf (D15),2.0,,
+B,02,1,test,yanlış sınıf (D15),6.0,,
+B,02,1,test,yanlış sınıf (D15),7.0,,
+B,02,1,test,yanlış sınıf (D15),8.0,,
+B,02,1,test,yanlış sınıf (D15),11.0,,
+B,02,1,test,yanlış sınıf (D15),13.0,,
+B,02,1,test,yanlış sınıf (D15),17.0,,
+B,02,1,test,yanlış sınıf (D15),19.0,,
+B,02,1,test,yanlış sınıf (D15),20.0,,
+B,02,1,test,yanlış sınıf (D15),23.0,,
+B,02,1,test,yanlış sınıf (D15),24.0,,
+B,02,2,test,yanlış sınıf (D15),2.0,,
+B,02,2,test,yanlış sınıf (D15),6.0,,
+B,02,2,test,yanlış sınıf (D15),7.0,,
+B,02,2,test,yanlış sınıf (D15),8.0,,
+B,02,2,test,yanlış sınıf (D15),10.0,,
+B,02,2,test,yanlış sınıf (D15),14.0,,
+B,02,2,test,yanlış sınıf (D15),16.0,,
+B,02,2,test,yanlış sınıf (D15),18.0,,
+B,02,2,test,yanlış sınıf (D15),19.0,,
+B,02,2,test,yanlış sınıf (D15),22.0,,
+B,02,2,test,yanlış sınıf (D15),23.0,,
+B,02,3,test,yanlış sınıf (D15),5.0,,
+B,02,3,test,yanlış sınıf (D15),6.0,,
+B,02,3,test,yanlış sınıf (D15),7.0,,
+B,02,3,test,yanlış sınıf (D15),10.0,,
+B,02,3,test,yanlış sınıf (D15),14.0,,
+B,02,3,test,yanlış sınıf (D15),16.0,,
+B,02,3,test,yanlış sınıf (D15),17.0,,
+B,02,3,test,yanlış sınıf (D15),20.0,,
+B,02,3,test,yanlış sınıf (D15),22.0,,
+B,02,3,test,yanlış sınıf (D15),23.0,,
+B,02,4,test,yanlış sınıf (D15),2.0,,
+B,02,4,test,yanlış sınıf (D15),6.0,,
+B,02,4,test,yanlış sınıf (D15),7.0,,
+B,02,4,test,yanlış sınıf (D15),8.0,,
+B,02,4,test,yanlış sınıf (D15),12.0,,
+B,02,4,test,yanlış sınıf (D15),13.0,,
+B,02,4,test,yanlış sınıf (D15),15.0,,
+B,02,4,test,yanlış sınıf (D15),17.0,,
+B,02,4,test,yanlış sınıf (D15),18.0,,
+B,02,4,test,yanlış sınıf (D15),21.0,,
+B,02,4,test,yanlış sınıf (D15),23.0,,
+B,02,4,test,yanlış sınıf (D15),24.0,,
+B,02,5,test,yanlış sınıf (D15),2.0,,
+B,02,5,test,yanlış sınıf (D15),6.0,,
+B,02,5,test,yanlış sınıf (D15),7.0,,
+B,02,5,test,yanlış sınıf (D15),8.0,,
+B,02,5,test,yanlış sınıf (D15),12.0,,
+B,02,5,test,yanlış sınıf (D15),17.0,,
+B,02,5,test,yanlış sınıf (D15),18.0,,
+B,02,5,test,yanlış sınıf (D15),21.0,,
+B,02,5,test,yanlış sınıf (D15),23.0,,
+B,02,5,test,yanlış sınıf (D15),24.0,,
+B,02,6,test,yanlış sınıf (D15),2.0,,
+B,02,6,test,yanlış sınıf (D15),7.0,,
+B,02,6,test,yanlış sınıf (D15),8.0,,
+B,02,6,test,yanlış sınıf (D15),9.0,,
+B,02,6,test,yanlış sınıf (D15),13.0,,
+B,02,6,test,yanlış sınıf (D15),18.0,,
+B,02,6,test,yanlış sınıf (D15),20.0,,
+B,02,6,test,yanlış sınıf (D15),23.0,,
+B,02,6,test,yanlış sınıf (D15),25.0,,
+B,02,6,test,yanlış sınıf (D15),26.0,,
+B,02,7,test,yanlış sınıf (D15),1.0,,
+B,02,7,test,yanlış sınıf (D15),6.0,,
+B,02,7,test,yanlış sınıf (D15),7.0,,
+B,02,7,test,yanlış sınıf (D15),8.0,,
+B,02,7,test,yanlış sınıf (D15),12.0,,
+B,02,7,test,yanlış sınıf (D15),15.0,,
+B,02,7,test,yanlış sınıf (D15),17.0,,
+B,02,7,test,yanlış sınıf (D15),18.0,,
+B,02,7,test,yanlış sınıf (D15),21.0,,
+B,02,7,test,yanlış sınıf (D15),23.0,,
+B,02,7,test,yanlış sınıf (D15),24.0,,
+B,02,8,test,yanlış sınıf (D15),1.0,,
+B,02,8,test,yanlış sınıf (D15),5.0,,
+B,02,8,test,yanlış sınıf (D15),6.0,,
+B,02,8,test,yanlış sınıf (D15),7.0,,
+B,02,8,test,yanlış sınıf (D15),11.0,,
+B,02,8,test,yanlış sınıf (D15),14.0,,
+B,02,8,test,yanlış sınıf (D15),16.0,,
+B,02,8,test,yanlış sınıf (D15),17.0,,
+B,02,8,test,yanlış sınıf (D15),19.0,,
+B,02,8,test,yanlış sınıf (D15),22.0,,
+B,02,8,test,yanlış sınıf (D15),23.0,,
+B,02,9,test,yanlış sınıf (D15),1.0,,
+B,02,9,test,yanlış sınıf (D15),5.0,,
+B,02,9,test,yanlış sınıf (D15),6.0,,
+B,02,9,test,yanlış sınıf (D15),7.0,,
+B,02,9,test,yanlış sınıf (D15),11.0,,
+B,02,9,test,yanlış sınıf (D15),12.0,,
+B,02,9,test,yanlış sınıf (D15),14.0,,
+B,02,9,test,yanlış sınıf (D15),16.0,,
+B,02,9,test,yanlış sınıf (D15),17.0,,
+B,02,9,test,yanlış sınıf (D15),20.0,,
+B,02,9,test,yanlış sınıf (D15),22.0,,
+B,02,9,test,yanlış sınıf (D15),23.0,,
+B,02,10,test,yanlış sınıf (D15),2.0,,
+B,02,10,test,yanlış sınıf (D15),7.0,,
+B,02,10,test,yanlış sınıf (D15),8.0,,
+B,02,10,test,yanlış sınıf (D15),9.0,,
+B,02,10,test,yanlış sınıf (D15),13.0,,
+B,02,10,test,yanlış sınıf (D15),16.0,,
+B,02,10,test,yanlış sınıf (D15),18.0,,
+B,02,10,test,yanlış sınıf (D15),19.0,,
+B,02,10,test,yanlış sınıf (D15),22.0,,
+B,02,10,test,yanlış sınıf (D15),24.0,,
+B,02,10,test,yanlış sınıf (D15),25.0,,
+B,02,11,test,yanlış sınıf (D15),3.0,,
+B,02,11,test,yanlış sınıf (D15),6.0,,
+B,02,11,test,yanlış sınıf (D15),7.0,,
+B,02,11,test,yanlış sınıf (D15),8.0,,
+B,02,11,test,yanlış sınıf (D15),12.0,,
+B,02,11,test,yanlış sınıf (D15),15.0,,
+B,02,11,test,yanlış sınıf (D15),16.0,,
+B,02,11,test,yanlış sınıf (D15),17.0,,
+B,02,11,test,yanlış sınıf (D15),20.0,,
+B,02,11,test,yanlış sınıf (D15),22.0,,
+B,02,11,test,yanlış sınıf (D15),23.0,,
+B,02,12,test,yanlış sınıf (D15),2.0,,
+B,02,12,test,yanlış sınıf (D15),6.0,,
+B,02,12,test,yanlış sınıf (D15),7.0,,
+B,02,12,test,yanlış sınıf (D15),8.0,,
+B,02,12,test,yanlış sınıf (D15),11.0,,
+B,02,12,test,yanlış sınıf (D15),13.0,,
+B,02,12,test,yanlış sınıf (D15),15.0,,
+B,02,12,test,yanlış sınıf (D15),16.0,,
+B,02,12,test,yanlış sınıf (D15),17.0,,
+B,02,12,test,yanlış sınıf (D15),20.0,,
+B,02,12,test,yanlış sınıf (D15),22.0,,
+B,02,12,test,yanlış sınıf (D15),23.0,,
+B,02,13,test,yanlış sınıf (D15),2.0,,
+B,02,13,test,yanlış sınıf (D15),7.0,,
+B,02,13,test,yanlış sınıf (D15),8.0,,
+B,02,13,test,yanlış sınıf (D15),9.0,,
+B,02,13,test,yanlış sınıf (D15),12.0,,
+B,02,13,test,yanlış sınıf (D15),14.0,,
+B,02,13,test,yanlış sınıf (D15),17.0,,
+B,02,13,test,yanlış sınıf (D15),18.0,,
+B,02,13,test,yanlış sınıf (D15),21.0,,
+B,02,13,test,yanlış sınıf (D15),23.0,,
+B,02,13,test,yanlış sınıf (D15),24.0,,
+B,02,14,test,yanlış sınıf (D15),1.0,,
+B,02,14,test,yanlış sınıf (D15),5.0,,
+B,02,14,test,yanlış sınıf (D15),6.0,,
+B,02,14,test,yanlış sınıf (D15),7.0,,
+B,02,14,test,yanlış sınıf (D15),11.0,,
+B,02,14,test,yanlış sınıf (D15),12.0,,
+B,02,14,test,yanlış sınıf (D15),14.0,,
+B,02,14,test,yanlış sınıf (D15),15.0,,
+B,02,14,test,yanlış sınıf (D15),16.0,,
+B,02,14,test,yanlış sınıf (D15),19.0,,
+B,02,14,test,yanlış sınıf (D15),21.0,,
+B,02,14,test,yanlış sınıf (D15),22.0,,
+B,02,15,test,yanlış sınıf (D15),4.0,,
+B,02,15,test,yanlış sınıf (D15),5.0,,
+B,02,15,test,yanlış sınıf (D15),6.0,,
+B,02,15,test,yanlış sınıf (D15),10.0,,
+B,02,15,test,yanlış sınıf (D15),13.0,,
+B,02,15,test,yanlış sınıf (D15),15.0,,
+B,02,15,test,yanlış sınıf (D15),17.0,,
+B,02,15,test,yanlış sınıf (D15),20.0,,
+B,02,15,test,yanlış sınıf (D15),21.0,,
+B,02,16,test,yanlış sınıf (D15),5.0,,
+B,02,16,test,yanlış sınıf (D15),6.0,,
+B,02,16,test,yanlış sınıf (D15),7.0,,
+B,02,16,test,yanlış sınıf (D15),11.0,,
+B,02,16,test,yanlış sınıf (D15),15.0,,
+B,02,16,test,yanlış sınıf (D15),16.0,,
+B,02,16,test,yanlış sınıf (D15),19.0,,
+B,02,16,test,yanlış sınıf (D15),22.0,,
+B,02,16,test,yanlış sınıf (D15),23.0,,
+A,02,0,test,yanlış sınıf (D16),,,
+A,02,2,test,yanlış sınıf (D16),,,
+A,02,7,test,yanlış sınıf (D16),,,
+A,02,8,test,yanlış sınıf (D16),,,
+A,02,9,test,yanlış sınıf (D16),,,
+A,02,10,test,yanlış sınıf (D16),,,
+A,02,11,test,yanlış sınıf (D16),,,
+A,02,12,test,yanlış sınıf (D16),,,
+A,02,13,test,yanlış sınıf (D16),,,
+A,02,14,test,yanlış sınıf (D16),,,
+A,02,15,test,yanlış sınıf (D16),,,
+B,02,9,test,yanlış sınıf (D16),,,
+B,02,12,test,yanlış sınıf (D16),,,
+B,02,14,test,yanlış sınıf (D16),,,

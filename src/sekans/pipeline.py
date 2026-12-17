@@ -68,6 +68,8 @@ def evaluate() -> dict:
     re = pd.read_csv(C.WORK_DIR / "predictions_recomputed.csv", dtype={"sequence": str})
     assert (locked.pred.values == re.pred.values).all(), "yeniden hesaplanan tahminler kilitliyle aynı değil"
     S5.save_metrics(out)
+    for s in ("val", "test"):
+        S3.loss_causes(s)  # betimsel kayıp tanısı; ayar seçimine katılmaz
     cells = S4.load_cells("cells")
     gtc = S4.load_cells("cells_gt")
     seg = pd.read_csv(C.OUT_DIR / "segmentation.csv", dtype={"sequence": str})

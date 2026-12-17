@@ -12,6 +12,9 @@ report_figures/
 unet/
 *.pth
 visual_guess/
+# Rapor PDF'i örnek ham görüntüler içerir (yalnızca özel teslim)
+teslim/
+*.pdf
 
 # Python / Jupyter
 .venv/

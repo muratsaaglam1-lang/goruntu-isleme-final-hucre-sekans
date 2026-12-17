@@ -1,0 +1,2 @@
+method,sequence,frame,n0,n1,mean_d0,mean_d1,pred,y_true,reason
+B,02,4,12,12,4.9432058908729575,4.733840518288978,1,1,oy eşit; sınıf 1 merkezine ortalama uzaklık küçük

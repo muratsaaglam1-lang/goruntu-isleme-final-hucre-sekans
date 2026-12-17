@@ -1,0 +1,20 @@
+# Veri seti ve ondan türetilen görüntüler (yeniden dağıtılmaz)
+data/
+work/
+*.zip
+*.tif
+*.tiff
+*.png
+!figures/*.png
+
+# Ham görüntü içeren şekiller ve U-Net çıktıları (yalnızca özel teslim)
+report_figures/
+unet/
+*.pth
+visual_guess/
+
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

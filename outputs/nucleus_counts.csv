@@ -1,0 +1,13 @@
+method,split,label,nuclei
+A,dev,0,1040
+A,dev,1,1446
+A,test,0,413
+A,test,1,411
+A,val,0,384
+A,val,1,421
+B,dev,0,986
+B,dev,1,1325
+B,test,0,391
+B,test,1,399
+B,val,0,380
+B,val,1,380

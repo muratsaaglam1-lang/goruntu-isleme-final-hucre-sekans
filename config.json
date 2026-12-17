@@ -1,0 +1,906 @@
+{
+  "student": {
+    "name": "Murat Sağlam",
+    "student_no": "264327008"
+  },
+  "seed": 29034,
+  "seed_rule": "öğrenci numarasının son beş hanesi + 2026 = 27008 + 2026",
+  "dataset": {
+    "name": "Fluo-N2DH-GOWT1 (Cell Tracking Challenge eğitim arşivi)",
+    "url": "https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DH-GOWT1.zip",
+    "zip_sha256": "1a7bd9a7d1d10c4122c7782427b437246fb69cc3322a975485c04e206f64fc2c",
+    "class_labels": {
+      "01": 0,
+      "02": 1
+    }
+  },
+  "split": {
+    "test": [
+      0,
+      16
+    ],
+    "val": [
+      22,
+      37
+    ],
+    "dev": [
+      43,
+      91
+    ],
+    "buffer": [
+      [
+        17,
+        21
+      ],
+      [
+        38,
+        42
+      ]
+    ],
+    "frames": {
+      "buffer": 20,
+      "dev": 98,
+      "test": 34,
+      "val": 32
+    }
+  },
+  "method_A": {
+    "start_point_vize": {
+      "intensity": {
+        "method": "log",
+        "p_high": 99.9
+      },
+      "filter": {
+        "method": "gaussian",
+        "ksize": 9
+      },
+      "order": "filter_first",
+      "segmentation": {
+        "method": "adaptive_gaussian",
+        "block_size": 151,
+        "C": -20
+      },
+      "morphology": [
+        {
+          "op": "open",
+          "size": 7
+        },
+        {
+          "op": "close",
+          "size": 11
+        },
+        {
+          "op": "fill_holes"
+        }
+      ],
+      "separation": {
+        "method": "none"
+      },
+      "min_area": 300,
+      "clear_border": true,
+      "name": "Pipeline B"
+    },
+    "chosen": {
+      "name": "A1 (C = -1.5·σ̂)",
+      "intensity": {
+        "method": "log",
+        "p_high": 99.9
+      },
+      "filter": {
+        "method": "gaussian",
+        "ksize": 9
+      },
+      "order": "filter_first",
+      "segmentation": {
+        "method": "adaptive_gaussian_noise",
+        "block_size": 151,
+        "k": 1.5
+      },
+      "morphology": [
+        {
+          "op": "open",
+          "size": 7
+        },
+        {
+          "op": "close",
+          "size": 11
+        },
+        {
+          "op": "fill_holes"
+        }
+      ]
+    },
+    "change": "C = -k * sigma_hat (MAD tabanlı gürültü kestirimi, kare başına); k dev'de seçildi",
+    "k_grid": [
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5
+    ],
+    "k_star": 1.5,
+    "val_MAE_A0_vize": 7.0625,
+    "val_MAE_A1": 1.21875
+  },
+  "method_B_unet": {
+    "seed": 29034,
+    "pilot": false,
+    "train": [
+      [
+        "01",
+        43
+      ],
+      [
+        "01",
+        44
+      ],
+      [
+        "01",
+        45
+      ],
+      [
+        "01",
+        46
+      ],
+      [
+        "01",
+        47
+      ],
+      [
+        "01",
+        48
+      ],
+      [
+        "01",
+        49
+      ],
+      [
+        "01",
+        50
+      ],
+      [
+        "01",
+        51
+      ],
+      [
+        "01",
+        52
+      ],
+      [
+        "01",
+        53
+      ],
+      [
+        "01",
+        54
+      ],
+      [
+        "01",
+        55
+      ],
+      [
+        "01",
+        56
+      ],
+      [
+        "01",
+        57
+      ],
+      [
+        "01",
+        58
+      ],
+      [
+        "01",
+        59
+      ],
+      [
+        "01",
+        60
+      ],
+      [
+        "01",
+        61
+      ],
+      [
+        "01",
+        62
+      ],
+      [
+        "01",
+        63
+      ],
+      [
+        "01",
+        64
+      ],
+      [
+        "01",
+        65
+      ],
+      [
+        "01",
+        66
+      ],
+      [
+        "01",
+        67
+      ],
+      [
+        "01",
+        68
+      ],
+      [
+        "01",
+        69
+      ],
+      [
+        "01",
+        70
+      ],
+      [
+        "01",
+        71
+      ],
+      [
+        "01",
+        72
+      ],
+      [
+        "01",
+        73
+      ],
+      [
+        "01",
+        74
+      ],
+      [
+        "01",
+        75
+      ],
+      [
+        "01",
+        76
+      ],
+      [
+        "01",
+        77
+      ],
+      [
+        "01",
+        78
+      ],
+      [
+        "01",
+        79
+      ],
+      [
+        "01",
+        80
+      ],
+      [
+        "01",
+        81
+      ],
+      [
+        "01",
+        82
+      ],
+      [
+        "01",
+        83
+      ],
+      [
+        "01",
+        84
+      ],
+      [
+        "01",
+        85
+      ],
+      [
+        "01",
+        86
+      ],
+      [
+        "01",
+        87
+      ],
+      [
+        "01",
+        88
+      ],
+      [
+        "01",
+        89
+      ],
+      [
+        "01",
+        90
+      ],
+      [
+        "01",
+        91
+      ],
+      [
+        "02",
+        43
+      ],
+      [
+        "02",
+        44
+      ],
+      [
+        "02",
+        45
+      ],
+      [
+        "02",
+        46
+      ],
+      [
+        "02",
+        47
+      ],
+      [
+        "02",
+        48
+      ],
+      [
+        "02",
+        49
+      ],
+      [
+        "02",
+        50
+      ],
+      [
+        "02",
+        51
+      ],
+      [
+        "02",
+        52
+      ],
+      [
+        "02",
+        53
+      ],
+      [
+        "02",
+        54
+      ],
+      [
+        "02",
+        55
+      ],
+      [
+        "02",
+        56
+      ],
+      [
+        "02",
+        57
+      ],
+      [
+        "02",
+        58
+      ],
+      [
+        "02",
+        59
+      ],
+      [
+        "02",
+        60
+      ],
+      [
+        "02",
+        61
+      ],
+      [
+        "02",
+        62
+      ],
+      [
+        "02",
+        63
+      ],
+      [
+        "02",
+        64
+      ],
+      [
+        "02",
+        65
+      ],
+      [
+        "02",
+        66
+      ],
+      [
+        "02",
+        67
+      ],
+      [
+        "02",
+        68
+      ],
+      [
+        "02",
+        69
+      ],
+      [
+        "02",
+        70
+      ],
+      [
+        "02",
+        71
+      ],
+      [
+        "02",
+        72
+      ],
+      [
+        "02",
+        73
+      ],
+      [
+        "02",
+        74
+      ],
+      [
+        "02",
+        75
+      ],
+      [
+        "02",
+        76
+      ],
+      [
+        "02",
+        77
+      ],
+      [
+        "02",
+        78
+      ],
+      [
+        "02",
+        79
+      ],
+      [
+        "02",
+        80
+      ],
+      [
+        "02",
+        81
+      ],
+      [
+        "02",
+        82
+      ],
+      [
+        "02",
+        83
+      ],
+      [
+        "02",
+        84
+      ],
+      [
+        "02",
+        85
+      ],
+      [
+        "02",
+        86
+      ],
+      [
+        "02",
+        87
+      ],
+      [
+        "02",
+        88
+      ],
+      [
+        "02",
+        89
+      ],
+      [
+        "02",
+        90
+      ],
+      [
+        "02",
+        91
+      ]
+    ],
+    "val": [
+      [
+        "01",
+        22
+      ],
+      [
+        "01",
+        23
+      ],
+      [
+        "01",
+        24
+      ],
+      [
+        "01",
+        25
+      ],
+      [
+        "01",
+        26
+      ],
+      [
+        "01",
+        27
+      ],
+      [
+        "01",
+        28
+      ],
+      [
+        "01",
+        29
+      ],
+      [
+        "01",
+        30
+      ],
+      [
+        "01",
+        31
+      ],
+      [
+        "01",
+        32
+      ],
+      [
+        "01",
+        33
+      ],
+      [
+        "01",
+        34
+      ],
+      [
+        "01",
+        35
+      ],
+      [
+        "01",
+        36
+      ],
+      [
+        "01",
+        37
+      ],
+      [
+        "02",
+        22
+      ],
+      [
+        "02",
+        23
+      ],
+      [
+        "02",
+        24
+      ],
+      [
+        "02",
+        25
+      ],
+      [
+        "02",
+        26
+      ],
+      [
+        "02",
+        27
+      ],
+      [
+        "02",
+        28
+      ],
+      [
+        "02",
+        29
+      ],
+      [
+        "02",
+        30
+      ],
+      [
+        "02",
+        31
+      ],
+      [
+        "02",
+        32
+      ],
+      [
+        "02",
+        33
+      ],
+      [
+        "02",
+        34
+      ],
+      [
+        "02",
+        35
+      ],
+      [
+        "02",
+        36
+      ],
+      [
+        "02",
+        37
+      ]
+    ],
+    "patch": 256,
+    "batch": 8,
+    "max_epochs": 30,
+    "patience": 5,
+    "lr": 0.001,
+    "threshold": 0.5,
+    "lo": 0,
+    "hi": 255,
+    "torch": "2.14.1+cu130",
+    "device": "cuda",
+    "best_epoch": 13,
+    "val_dice": 0.9695741220093692,
+    "reference": "ST",
+    "seconds": 465.42,
+    "starter_changes": [
+      "SON_BES='27008'",
+      "ROOT=data/Fluo-N2DH-GOWT1",
+      "OUT=unet/final/<seed>"
+    ],
+    "mask_source": "unet/final/29034/binary/*.png (255 ön plan)",
+    "png_reproduction_identical_frames": 114,
+    "png_reproduction_max_pixel_diff": 3
+  },
+  "postprocess_common": {
+    "fill_holes": true,
+    "min_area": 300,
+    "watershed": true,
+    "ws_sigma": 2.0,
+    "ws_h": 3.0,
+    "min_solidity": null,
+    "clear_border": true,
+    "name": "P2k--300"
+  },
+  "postprocess_selection_rule": "dev'de A ve B sayım MAE ortalaması en düşük; eşitlikte basit ayar",
+  "feature_exclusion": "kenara değen nesneler son işlemde çıkarılır (A ve B aynı kural)",
+  "features": {
+    "first_order": [
+      "mean",
+      "median",
+      "std",
+      "min",
+      "max",
+      "skewness",
+      "kurtosis",
+      "entropy"
+    ],
+    "shape": [
+      "area",
+      "perimeter",
+      "circularity",
+      "eccentricity",
+      "solidity",
+      "major_axis",
+      "minor_axis",
+      "axis_ratio"
+    ],
+    "texture": [
+      "contrast",
+      "dissimilarity",
+      "homogeneity",
+      "energy",
+      "asm",
+      "correlation",
+      "joint_entropy",
+      "max_prob"
+    ],
+    "hist_bins": 256,
+    "intensity_range_dev": [
+      0.0,
+      255.0
+    ],
+    "std_ddof_pixels_frames_scaling": 0,
+    "std_ddof_fisher_cohen": 1,
+    "skew_kurtosis": "scipy bias=False, kurtosis fisher=True",
+    "entropy": "log2, 256 kutu, p>0",
+    "connectivity": 8,
+    "perimeter": "skimage regionprops perimeter",
+    "circularity": "4*pi*A/P^2 (P=0 -> NA)",
+    "axis_ratio": "major/minor (minor=0 -> NA)",
+    "glcm": {
+      "levels": 32,
+      "distance": 1,
+      "angles": [
+        0,
+        45,
+        90,
+        135
+      ],
+      "pairs": "iki ucu da çekirdek içinde",
+      "symmetric": true,
+      "normalized": true,
+      "quantization": "q = min(L-1, floor(L*x)), x = (clip(v, lo, hi) - lo) / (hi - lo)",
+      "angle_average": "geçerli yönler eşit ağırlık",
+      "experiment_grid": [
+        [
+          16,
+          1
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          32,
+          2
+        ]
+      ]
+    },
+    "d15": "x' = (x - m) / (M - m) çekirdek içinde; q = min(31, floor(32 x')); M = m -> NA, dev medyanı",
+    "preprocessing_control": {
+      "minmax": "kare min-maks [0,1], sabit kare 0",
+      "clahe": {
+        "clipLimit": 2.0,
+        "tileGridSize": [
+          8,
+          8
+        ],
+        "input": "round(255 * minmax) uint8",
+        "output": "/255"
+      }
+    }
+  },
+  "selection": {
+    "spearman_limit": 0.9,
+    "eps": 1e-12,
+    "sizes": [
+      10,
+      5,
+      3,
+      1
+    ],
+    "nucleus": {
+      "A": {
+        "top10": [
+          "dissimilarity",
+          "skewness",
+          "kurtosis",
+          "circularity",
+          "solidity",
+          "minor_axis",
+          "axis_ratio",
+          "major_axis",
+          "perimeter",
+          "homogeneity"
+        ],
+        "top5": [
+          "dissimilarity",
+          "skewness",
+          "kurtosis",
+          "circularity",
+          "solidity"
+        ],
+        "top3": [
+          "dissimilarity",
+          "skewness",
+          "kurtosis"
+        ],
+        "top1": [
+          "dissimilarity"
+        ]
+      },
+      "B": {
+        "top10": [
+          "dissimilarity",
+          "skewness",
+          "kurtosis",
+          "circularity",
+          "solidity",
+          "axis_ratio",
+          "min",
+          "minor_axis",
+          "major_axis",
+          "perimeter"
+        ],
+        "top5": [
+          "dissimilarity",
+          "skewness",
+          "kurtosis",
+          "circularity",
+          "solidity"
+        ],
+        "top3": [
+          "dissimilarity",
+          "skewness",
+          "kurtosis"
+        ],
+        "top1": [
+          "dissimilarity"
+        ]
+      }
+    },
+    "frame_top10": {
+      "A": [
+        "median__std",
+        "energy__median",
+        "std__std",
+        "std__mean",
+        "correlation__median",
+        "skewness__median",
+        "kurtosis__median",
+        "perimeter__std",
+        "minor_axis__median",
+        "eccentricity__median"
+      ],
+      "B": [
+        "energy__median",
+        "median__std",
+        "max__mean",
+        "median__median",
+        "skewness__mean",
+        "skewness__median",
+        "max__median",
+        "max_prob__mean",
+        "correlation__median",
+        "area__std"
+      ]
+    },
+    "d12_choice": {
+      "A": "D10",
+      "B": "D10"
+    },
+    "d12_rule": "doğrulamada kare oyu dengeli doğruluk; eşitlikte daha az özellik"
+  },
+  "decision_rules": {
+    "nearest_centroid": "Öklid, standart z puanı, eşitlikte sınıf 0",
+    "D11": "iki dev sınıf ortalamasının orta noktası",
+    "vote": "çoğunluk; eşitlikte ortalama merkez uzaklığı küçük; o da eşitse 0",
+    "no_nuclei_frame": "karar yok"
+  },
+  "visual_guess": {
+    "per_sequence": 5,
+    "source": "doğrulama",
+    "seed": 29034
+  },
+  "software": {
+    "python": "3.14.11",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "opencv": "5.1.0",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "tifffile": "2026.12.12",
+    "torch": "2.14.1+cu130",
+    "os": "Windows-11-10.0.26300-SP0",
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "cuda": "13.0"
+  },
+  "written_at_utc": "2026-12-17T16:28:02+00:00"
+}

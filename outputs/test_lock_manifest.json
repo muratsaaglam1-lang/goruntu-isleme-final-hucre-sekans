@@ -1,0 +1,9 @@
+{
+  "predictions.csv": "fb68ac634801686f7c63f9497062e13c9eb16b04ce0070a2e5dc092fdbe6c44e",
+  "selection.csv": "0c9b58e5ba643bc8522f5c478e93fa7c6d64976e0781877cb58465e1b81b3022",
+  "frames.csv": "ad1f53a18bf715ff461aa5f93271dafa3497417f3db948233ccfa20e6089152b",
+  "split.csv": "5ed08a22d8ad42acb6c321ee5d4041b6674ba944811962ae975e6dfc539055ff",
+  "config.json": "a0c4ed79e5e3f43cf0afa1e1b1c4a6de9fd2d67f34a312d72af5c1d7954d9e49",
+  "locked_at_utc": "2026-12-17T16:32:36+00:00",
+  "note": "Test metrikleri bu kilit dosyası oluşturulduktan sonra hesaplanmıştır."
+}
